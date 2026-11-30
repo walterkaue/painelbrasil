@@ -34,6 +34,7 @@ texto foi escrito pra leitura na tela, não pra fala.
 | 23/11/2026 | Boletim Salesforce nº 14 (23/11) | 705 | 860 / 10.000 | [jornal/salesforce/2026-11-23/resumo.mp3](salesforce/2026-11-23/resumo.mp3) |
 | 23/11/2026 | Análise de Mercado nº 14 (23/11) | 735 | 1.595 / 10.000 | [jornal/mercado/2026-11-23/resumo.mp3](mercado/2026-11-23/resumo.mp3) |
 | 30/11/2026 | Boletim Salesforce nº 15 (30/11) | 750 | 2.345 / 10.000 | [jornal/salesforce/2026-11-30/resumo.mp3](salesforce/2026-11-30/resumo.mp3) |
+| 30/11/2026 | Análise de Mercado nº 15 (30/11) | 792 | 3.137 / 10.000 | [jornal/mercado/2026-11-30/resumo.mp3](mercado/2026-11-30/resumo.mp3) |
 
 \* calculado pelo padrão 1:1 já confirmado no primeiro áudio — não conferido com o saldo real da
 conta nesta linha, atualizar se divergir.

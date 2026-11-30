@@ -89,6 +89,15 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
     <a class="prev" href="/jornal/mercado/2026-11-23/">← Edição anterior · nº 14</a>
   </nav>
 
+  <div class="ouvir" data-ouvir-edicao hidden>
+    <button type="button" class="ouvir-btn">
+      <span class="ouvir-icone" aria-hidden="true" focusable="false"></span>
+      <span class="ouvir-rotulo">Ouvir o resumo</span>
+    </button>
+    <span class="ouvir-tempo" data-ouvir-tempo hidden></span>
+    <audio data-ouvir-audio preload="none" src="/jornal/mercado/2026-11-30/resumo.mp3"></audio>
+  </div>
+
   <section class="destaque mercado">
     <p class="faixa"><span class="rot observar">Abertura</span>
       <span class="rot prazo">17 dias</span>
@@ -165,8 +174,8 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
           <div class="leitura">
             <p class="rotulo">Leitura — opinião, não fato</p>
             <p>O detalhe que mais me chama atenção é a composição: a previsão de receita sobe mesmo
-              com o crescimento do PIB revisado para baixo, e a alta vem de royalties e participações — que sobem
-              R$ 38,5 bilhões, mais que todo o acréscimo —, não de tributo — a receita administrada pela Receita Federal, ao
+              com o crescimento do PIB revisado para baixo, e a alta vem de royalties e participações, que sobem
+              R$ 38,5 bilhões, mais que todo o acréscimo, e não de tributo: a receita administrada pela Receita Federal, ao
               contrário, cai. Para mim, isso indica que o reforço do Orçamento de 2027 depende mais de
               receita ligada a petróleo do que de arrecadação, o que torna esse número mais sensível a
               preço e produção do que o total sugere à primeira vista.</p>
