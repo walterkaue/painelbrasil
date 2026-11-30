@@ -12,7 +12,15 @@
   <atom:link href="https://kauewalter.com.br/jornal/salesforce/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Boletim semanal sobre Marketing Cloud Engagement, Marketing Cloud Next, Data 360 e Agentforce. Publicado toda segunda-feira, com nível de confiança declarado em cada item.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 08:00:00 -0300</lastBuildDate>
+
+  <item>
+    <title>nº 15 — Desde 23 de novembro, parte de quem usa Agentforce Contact Center Native Voice não consegue subir áudio de URA, com correção prevista para esta semana; e a Salesforce divulga o 3º trimestre fiscal de 2027 em 2 de dezembro</title>
+    <link>https://kauewalter.com.br/jornal/salesforce/2026-11-30/</link>
+    <guid isPermaLink="true">https://kauewalter.com.br/jornal/salesforce/2026-11-30/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 -0300</pubDate>
+    <description>Incidente em aberto no Agentforce Contact Center Native Voice trava o upload de áudio de URA desde 23 de novembro, com correção prevista para esta semana; e a Salesforce divulga o 3º trimestre fiscal de 2027 em 2 de dezembro.</description>
+  </item>
 
   <item>
     <title>nº 14 — Marketing Cloud Next, Data 360 e Marketing Cloud Engagement seguem com as três notas de versão bloqueadas nesta sessão, e a página consolidada de changelog que salvou a edição anterior volta com uma versão que parece desatualizada — o que confirmou foi a Salesforce anunciando com a Microsoft o Copilotforce, e a API do status oficial revelando quatro degradações recentes em Agentforce e Marketing Cloud, todas já resolvidas</title>
