@@ -84,6 +84,15 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
     <a class="prev" href="/jornal/salesforce/2026-11-23/">← Edição anterior · nº 14</a>
   </nav>
 
+  <div class="ouvir" data-ouvir-edicao hidden>
+    <button type="button" class="ouvir-btn">
+      <span class="ouvir-icone" aria-hidden="true" focusable="false"></span>
+      <span class="ouvir-rotulo">Ouvir o resumo</span>
+    </button>
+    <span class="ouvir-tempo" data-ouvir-tempo hidden></span>
+    <audio data-ouvir-audio preload="none" src="/jornal/salesforce/2026-11-30/resumo.mp3"></audio>
+  </div>
+
   <section class="destaque">
     <p class="faixa"><span class="rot observar">Panorama da semana</span>
       <span class="rot prazo">vigente</span>
