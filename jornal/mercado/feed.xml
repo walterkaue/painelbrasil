@@ -12,7 +12,15 @@
   <atom:link href="https://kauewalter.com.br/jornal/mercado/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Boletim semanal de macro e negócios: o que órgão oficial divulgou, o que tem data marcada e o que muda mecanicamente para quem vende tecnologia e serviço no Brasil.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 30 Nov 2026 08:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 08:00:00 -0300</lastBuildDate>
+
+  <item>
+    <title>nº 16 — PIB recua 0,4% no terceiro trimestre e a indústria cai 0,2% em outubro; CMO aprova os 16 relatórios setoriais do Orçamento de 2027; CAE pauta a alíquota da CBS para 8 de dezembro, e o Copom decide no dia 9</title>
+    <link>https://kauewalter.com.br/jornal/mercado/2026-12-07/</link>
+    <guid isPermaLink="true">https://kauewalter.com.br/jornal/mercado/2026-12-07/</guid>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 -0300</pubDate>
+    <description>PIB recua 0,4% no 3º trimestre, indústria cai 0,2% em outubro, CMO aprova a etapa setorial do Orçamento de 2027 e a CAE pauta a alíquota da CBS para 8 de dezembro, véspera do Copom.</description>
+  </item>
 
   <item>
     <title>nº 15 — CMO aprova os relatórios da receita e preliminar do Orçamento de 2027, a prévia da inflação desacelera para 0,22% e o desemprego iguala a mínima de 5,1%; a Receita abre consulta sobre tributação de dividendos até 9 de dezembro</title>
