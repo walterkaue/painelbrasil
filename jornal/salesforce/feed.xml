@@ -12,7 +12,15 @@
   <atom:link href="https://kauewalter.com.br/jornal/salesforce/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Boletim semanal sobre Marketing Cloud Engagement, Marketing Cloud Next, Data 360 e Agentforce. Publicado toda segunda-feira, com nível de confiança declarado em cada item.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 30 Nov 2026 08:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 08:00:00 -0300</lastBuildDate>
+
+  <item>
+    <title>nº 16 — Agente de IA que acessa a Salesforce passa a ter registro e preço: o registro de agente pessoal entra em GA em 8 de dezembro, e os que já estão em uso precisam ser registrados até 8 de março de 2027</title>
+    <link>https://kauewalter.com.br/jornal/salesforce/2026-12-07/</link>
+    <guid isPermaLink="true">https://kauewalter.com.br/jornal/salesforce/2026-12-07/</guid>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 -0300</pubDate>
+    <description>Registro e preço para agentes de IA na Salesforce, com GA em 8 de dezembro e prazo até 8 de março de 2027 para registrar os agentes pessoais já em uso; Agent Memory sobre o Data 360 em GA; ChatGPTforce; resultado do 3º trimestre fiscal de 2027; e o incidente do AFCC Native Voice ainda aberto.</description>
+  </item>
 
   <item>
     <title>nº 15 — Desde 23 de novembro, parte de quem usa Agentforce Contact Center Native Voice não consegue subir áudio de URA, com correção prevista para esta semana; e a Salesforce divulga o 3º trimestre fiscal de 2027 em 2 de dezembro</title>

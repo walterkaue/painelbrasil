@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boletim Salesforce nº 16 — 7 de dezembro de 2026 — Kauê Walter</title>
+<meta name="description" content="Agente de IA que acessa a Salesforce passa a ter registro e preço: o registro de agente pessoal entra em GA em 8 de dezembro, e os agentes pessoais já em uso precisam ser registrados até 8 de março de 2027. Mais: o 3º trimestre fiscal de 2027 e o incidente do AFCC Native Voice, ainda aberto.">
+<link rel="canonical" href="https://kauewalter.com.br/jornal/salesforce/2026-12-07/">
+<meta name="author" content="Kauê Walter">
+<meta property="og:site_name" content="Kauê Walter">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Boletim Salesforce nº 16 — 7 de dezembro de 2026">
+<meta property="og:description" content="Agente de IA que acessa a Salesforce passa a ter registro e preço: GA em 8 de dezembro e prazo até 8 de março de 2027 para registrar os agentes pessoais já em uso.">
+<meta property="og:url" content="https://kauewalter.com.br/jornal/salesforce/2026-12-07/">
+<meta property="article:published_time" content="2026-12-07">
+<meta property="og:image" content="https://kauewalter.com.br/assets/og-jornal.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Boletim Salesforce nº 16 — 7 de dezembro de 2026 — A Banca">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Boletim Salesforce nº 16 — 7 de dezembro de 2026">
+<meta name="twitter:description" content="Registro e preço para agentes de IA na Salesforce: GA em 8 de dezembro, prazo até 8 de março de 2027 para registrar os agentes pessoais já em uso; e o 3º trimestre fiscal de 2027.">
+<meta name="twitter:image" content="https://kauewalter.com.br/assets/og-jornal.png">
+<link rel="icon" href="/assets/kw.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Boletim Salesforce — RSS" href="/jornal/salesforce/feed.xml">
+<script>
+/* Tema antes da primeira pintura — mesma chave do resto do site. */
+(function(){try{var s=localStorage.getItem('kw-tema');
+if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s);}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:SOFT,WONK,opsz,wght@0..100,0..1,9..144,100..900&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="/assets/kw.css">
+<link rel="stylesheet" href="/assets/jornal.css">
+<script src="/assets/ouvir.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="/"><span class="mark">KW</span> Kauê Walter</a>
+    <nav>
+      <a href="/">Carreira</a>
+      <a href="/jornal/" aria-current="page">A Banca</a>
+      <a href="/biblioteca/">Biblioteca</a>
+      <a href="/#contato">Contato</a>
+      <button class="tgl" id="tgl" type="button" aria-pressed="false"
+              aria-label="Alternar entre tema claro e escuro">Tema</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="w">
+
+  <nav class="cadernos" aria-label="Cadernos do jornal">
+    <a class="capa" href="/jornal/">← Capa</a>
+    <a class="cad" href="/jornal/salesforce/" aria-current="page">Salesforce</a>
+    <a class="cad" href="/jornal/mercado/">Mercado</a>
+  </nav>
+
+  <header class="jornal-head">
+    <div class="rule">
+      <div>
+        <p class="kicker"><a href="/jornal/salesforce/">Boletim Salesforce</a> · edição nº 16</p>
+        <h1>Agente de IA que acessa a Salesforce passa a ter registro e preço: o registro de agente pessoal entra em GA em 8 de dezembro, e os que já estão em uso precisam ser registrados até 8 de março de 2027</h1>
+        <p class="sub">Marketing Cloud Engagement, Marketing Cloud Next, Data 360 e Agentforce,
+          filtrados por uma pergunta só: isso tem prazo ou muda o jeito de trabalhar?</p>
+      </div>
+      <p class="carimbo">
+        <b>Segunda, 7 dez 2026</b>
+        Corte: 7 dez, 05h BRT<br>
+        5 itens · 3 com prazo<br>
+        <span class="foco">MCE · MC Next · Data 360 · Agentforce</span>
+      </p>
+    </div>
+  </header>
+
+  <nav class="nav-edicoes" aria-label="Navegar entre edições">
+    <a class="prev" href="/jornal/salesforce/2026-11-30/">← Edição anterior · nº 15</a>
+  </nav>
+
+  <section class="destaque">
+    <p class="faixa"><span class="rot acao">Panorama da semana</span>
+      <span class="rot prazo">1 dia</span>
+      <span class="conf">confiança alta · fonte oficial</span></p>
+    <h2>A semana do resultado trimestral trouxe a regra nova para agente de IA dentro da Salesforce — com data a partir de amanhã — e duas novidades de Data 360</h2>
+    <p>Junto com o resultado do 3º trimestre fiscal de 2027, a Salesforce publicou em 2 de dezembro como agentes
+      de IA vão acessar a plataforma e quanto isso vai custar. Todo agente passa a se registrar e a se identificar
+      como agente em cada chamada. O <b>agente pessoal</b> — o que age como o próprio usuário, a partir do
+      Claude, do Copilot ou do ChatGPT, por exemplo — usa uma franquia mensal de ações incluída na licença; o
+      registro dele entra em GA em <b>8 de dezembro</b>, e quem já usa agente pessoal tem até <b>8 de março de
+      2027</b> para registrá-lo. O <b>agente corporativo</b>, que age pela empresa e não por uma pessoa, será
+      cobrado por ação em Flex Credits, mas só depois de aviso por escrito com pelo menos 30 dias de antecedência.
+      Integração tradicional por API não muda.</p>
+    <p>No mesmo pacote, a Salesforce colocou em GA o Agent Memory, construído sobre o Data 360, e anunciou com a
+      OpenAI o ChatGPTforce, que permite ao Data 360 mandar sinal de conversão para os anúncios do ChatGPT. O
+      resultado do trimestre — pendência da edição anterior — saiu em 2 de dezembro, e o incidente do Agentforce
+      Contact Center Native Voice seguia aberto no corte desta edição, com a correção testada e ainda à espera de
+      ir para produção. Para Marketing Cloud Engagement e Marketing Cloud Next, as notas de versão continuaram sem
+      abrir; o que não deu para ver está no fim da página.</p>
+  </section>
+
+  <div class="colunas">
+
+    <div>
+      <p class="divisor">Itens da semana</p>
+      <div class="itens">
+      <!-- ITENS-INICIO — para acrescentar um item à mão, copie o bloco-modelo
+           que está comentado no fim deste arquivo e cole aqui dentro. -->
+
+        <article class="item acao">
+          <p class="faixa"><span class="rot acao">Ação</span>
+            <span class="rot prazo">1 dia</span> Agentforce · Plataforma · Agentes externos
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>Agente de IA que acessa a Salesforce passa a ter registro obrigatório e preço publicado: o registro de agente pessoal entra em GA em 8 de dezembro, com prazo até 8 de março de 2027 para registrar os que já estão em uso</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>A Salesforce publicou em 2 de dezembro de 2026, na newsroom oficial, o texto
+              "How Agents Will Work with Salesforce, and What It Will Cost", citado também no comunicado de
+              resultado do trimestre. A regra geral: todo software que age como agente dentro da Salesforce precisa
+              se registrar e se identificar como agente "em toda requisição" — apresentar um agente como integração
+              comum para não registrá-lo "não é permitido" pelos termos. O registro substitui a configuração de
+              External Client App usada hoje. Para <b>agentes pessoais</b> (que agem como o usuário), cada edição
+              inclui uma franquia mensal de ações por usuário licenciado, somada entre todos os usuários: 12.500 em
+              Max e Agentforce 1, 5.000 em Core e Advanced, 500 em Enterprise e Unlimited, 200 em Starter e Pro
+              Suite; chamadas de Discover e Describe são gratuitas e chamada que falha do lado da Salesforce não é
+              cobrada. <b>Agentes corporativos</b> (que agem pela organização, sem corresponder a uma licença
+              humana) serão cobrados por ação em Flex Credits: 2 créditos (US$ 0,01) por ação padrão — criar, ler,
+              atualizar ou apagar um registro de um objeto — e 20 créditos (US$ 0,10) pelo resto, inclusive
+              atualização simples que dispara automação. A cobrança "só começa depois de pelo menos 30 dias de aviso
+              por escrito". Agentforce, Slackbot e produtos adquiridos ficam fora desse medidor, e integrações
+              tradicionais mantêm limites e preço de API. Calendário publicado: 8 de dezembro, GA de agentes
+              pessoais e do registro; 14 de dezembro, Salesforce in Claude previsto para GA; 21 de janeiro, Premium
+              Agentic Security previsto para GA; fevereiro, agentes corporativos e de parceiro previstos para GA. O
+              texto não menciona Marketing Cloud nem Data 360.</dd></div>
+            <div><dt>Por que importa</dt><dd>Muda a forma de ligar ferramenta de IA externa à org. Quem conectou
+              Claude, Copilot, ChatGPT ou um servidor MCP próprio passa a ter de tratar isso como agente registrado,
+              com escopo de acesso próprio, e não como mais uma integração. E a conta de quem automatiza pela
+              organização, e não por uma pessoa, passa a depender de quantas ações o agente faz — com a ressalva de
+              que "atualização simples" que dispara fluxo já conta como ação avançada.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Levantar, a partir de 8 de dezembro, quais agentes pessoais já
+              acessam a org (plugins de assistente, conexões MCP) e registrá-los antes de 8 de março de 2027. Separar desse inventário o que age
+              pela organização: é isso que será cobrado em Flex Credits depois do aviso de 30 dias. Quem está no
+              beta do Claude tem a conexão atual mantida até o início de março, para trocar pelo plugin GA.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://www.salesforce.com/news/stories/agents-pricing-packaging-update/">Salesforce News · How Agents Will Work with Salesforce, and What It Will Cost (2 dez 2026)</a></p>
+        </article>
+
+        <article class="item observar">
+          <p class="faixa"><span class="rot observar">Observar</span>
+            <span class="rot prazo">1 dia</span> Data 360 · Agentforce · Identidade de agente
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>Agent Memory, construído sobre o Data 360, entra em GA; e o Agent Identity, que separa ação de agente de ação de funcionário, chega em 8 de dezembro</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>Em 3 de dezembro, a newsroom oficial anunciou dois recursos de
+              infraestrutura de agente. O <b>Agent Memory</b> dá aos agentes uma memória compartilhada e governada
+              do negócio e dos clientes; é construído sobre o Data 360, que acrescenta um grafo de conhecimento e se
+              conecta a dado no lugar (Snowflake, Databricks, AWS, Microsoft) por zero copy. Junto vem o Context
+              Assembly, que entrega a cada agente só o dado, o conhecimento e a memória relevantes para a tarefa e
+              para as permissões dele. Agent Memory, Intelligent Context, Salesforce Catalog e Context Assembly
+              estão em GA desde o anúncio. O <b>Agent Identity</b>, com Scoped Access, dá a cada agente identidade
+              própria; agente que age por um funcionário "nunca excede as permissões" da pessoa que representa. Ele
+              entra em GA em 8 de dezembro, para agentes de terceiros que agem por um funcionário; a versão para
+              agentes que agem pela organização está prevista para o início de 2027.</dd></div>
+            <div><dt>Por que importa</dt><dd>É a peça técnica por trás do registro do item anterior: permissão
+              e auditoria passam a distinguir o que o agente fez do que a pessoa fez. E coloca o Data 360 como base
+              de contexto dos agentes, não só de segmentação e ativação.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Nenhuma ação obrigatória nesta semana. Quem cuida de segurança
+              e auditoria da org pode incluir o Agent Identity no planejamento do registro de agentes que começa em
+              8 de dezembro.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://www.salesforce.com/news/stories/agent-identity-business-context/">Salesforce News · Salesforce Gives AI Agents Their Own Identity and a Shared Business Context (3 dez 2026)</a></p>
+        </article>
+
+        <article class="item observar">
+          <p class="faixa"><span class="rot observar">Observar</span>
+            <span class="rot prazo">hoje</span> Salesforce · Resultado trimestral
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>3º trimestre fiscal de 2027: receita de US$ 11,6 bilhões, alta de 13%, e Data 360 com 177 trilhões de registros ingeridos no trimestre; webinar com a liderança hoje, às 16h30 de Brasília</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>A Salesforce divulgou em 2 de dezembro de 2026 o resultado do 3º trimestre do
+              ano fiscal de 2027 (encerrado em 31 de outubro), também arquivado na SEC como anexo 99.1 de um 8-K.
+              Receita de US$ 11,6 bilhões, alta de 13% sobre um ano antes, com US$ 470 milhões da Informatica;
+              obrigação de desempenho remanescente de curto prazo (cRPO) de US$ 33,6 bilhões, alta de 14%. A
+              previsão do 4º trimestre é de US$ 12,14 a 12,29 bilhões (alta de 8% a 10%), e a do ano fiscal subiu
+              US$ 75 milhões no ponto médio, para US$ 46,25 a 46,40 bilhões — com a empresa citando o dólar mais
+              forte. Nos produtos que este boletim acompanha: o Data 360 ingeriu 177 trilhões de registros no
+              trimestre, alta de 461%, dos quais 146 trilhões por zero copy (alta de 873%); a plataforma soma 15,2
+              bilhões de Agentic Work Units entregues, 7,2 bilhões só no trimestre; e as chamadas semanais aos
+              servidores MCP da Salesforce cresceram mais de seis vezes sobre o trimestre anterior. Marketing Cloud
+              aparece só dentro da categoria de receita "Apps", sem número próprio. O comunicado marca um webinar de
+              monetização e sucesso do cliente com a liderança para hoje, 7 de dezembro, às 11h30 PT — 16h30 de
+              Brasília.</dd></div>
+            <div><dt>Por que importa</dt><dd>Fecha a pendência da edição anterior. O número de ingestão do Data 360,
+              puxado por zero copy, e o salto das chamadas MCP ajudam a explicar por que a Salesforce passou a
+              registrar e cobrar o acesso de agente na mesma semana.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Nenhuma ação operacional. Quem acompanha roadmap pode assistir
+              ao webinar de hoje pelo site de relações com investidores.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx">Salesforce Investor Relations · Salesforce Delivers Record Third Quarter Fiscal 2027 Results</a> ·
+            <a href="https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm">SEC · 8-K de 2 dez 2026, anexo 99.1</a></p>
+        </article>
+
+        <article class="item observar">
+          <p class="faixa"><span class="rot observar">Observar</span>
+            <span class="rot prazo">vigente</span> Data 360 · Anúncios · OpenAI
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>ChatGPTforce: o Data 360 passa a mandar sinal de conversão para os anúncios do ChatGPT, e o plugin Salesforce in ChatGPT ganha voz e habilidades novas</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>Em 2 de dezembro, a Salesforce e a OpenAI anunciaram o ChatGPTforce. Na parte de
+              marketing, o comunicado diz que o Data 360 permite ao profissional de marketing compartilhar sinais de
+              conversão com a OpenAI para melhorar a segmentação de anúncios, e lista essa capacidade como disponível
+              já; montar públicos a partir do dado unificado do cliente para anúncios no ChatGPT é o próximo passo,
+              sem data. O plugin Salesforce in ChatGPT, também disponível já, passa a aceitar comando por voz e a
+              montar campanha e atualizar registro, respeitando as permissões e aprovações existentes na org.</dd></div>
+            <div><dt>Por que importa</dt><dd>É o primeiro destino de mídia em IA conversacional ligado ao Data 360
+              pelo lado de sinal de conversão — o mesmo tipo de fluxo que times de marketing já fazem com outras
+              plataformas de anúncio.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Nenhuma ação. Quem opera Data 360 para mídia paga pode
+              acompanhar a documentação do conector antes de qualquer piloto; o comunicado avisa que parte do que
+              descreve ainda está em desenvolvimento.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/">Salesforce News · Salesforce and OpenAI Introduce ChatGPTforce (2 dez 2026)</a></p>
+        </article>
+
+        <article class="item observar">
+          <p class="faixa"><span class="rot observar">Observar</span>
+            <span class="rot prazo">em aberto</span> Agentforce · Data 360 · Status
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>Status da semana: o incidente do AFCC Native Voice segue aberto, com a correção testada e à espera de produção; Data 360 e Agentforce tiveram uma interrupção cada, ambas resolvidas no mesmo dia</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>Na API pública do status oficial, o incidente 20004610 — upload de mídia
+              nova travado no Media File Management do Agentforce Contact Center (AFCC) Native Voice desde 23 de
+              novembro, tema da edição nº 15 — continuava "Active", sem horário de fim, na leitura feita antes do
+              corte desta edição. Houve duas atualizações: em 30 de novembro, às 07h49 UTC (04h49 de Brasília, minutos
+              antes do corte da nº 15, que não a registrou), a Salesforce disse ter identificado e testado uma
+              correção de código; em 1º de dezembro, às 06h05 UTC (03h05 de Brasília), repetiu que a correção foi
+              testada com sucesso e está "pendente de implantação em produção". Não houve atualização depois disso.
+              Na mesma API, dois registros novos dos produtos deste boletim, ambos resolvidos: em 2 de dezembro, o
+              Agentforce ficou indisponível para parte dos clientes de GovCloud das 15h01 às 16h27 UTC (12h01 às
+              13h27 de Brasília), por uma mudança de configuração de roteamento, revertida; e em 4 de dezembro, o
+              Data 360 (serviço "Customer360Audiences") teve interrupção de recurso de severidade "major" em 14
+              instâncias, das 14h41 às 15h17 UTC (11h41 às 12h17 de Brasília), sem causa informada.</dd></div>
+            <div><dt>Por que importa</dt><dd>A previsão de correção "no início desta semana" registrada na nº 15 não
+              se cumpriu até o corte. Quem está parado na configuração de URA continua dependendo de uma implantação
+              da Salesforce, não de ajuste próprio.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Quem opera AFCC Native Voice: seguir acompanhando o incidente
+              e o artigo de Known Issue citado nele, e testar o upload de novo quando o registro for dado como
+              resolvido. Para os dois incidentes encerrados, nada a fazer além de conferir, se a org estiver numa
+              das instâncias listadas, se algum processo daquele intervalo precisa ser refeito.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://api.status.salesforce.com/v1/incidents">Salesforce Trust Status · API de incidentes (20004610, 20004616, 20004619)</a></p>
+        </article>
+
+      <!-- ITENS-FIM -->
+      </div>
+    </div>
+
+    <aside>
+      <div class="agenda">
+        <h2>Agenda</h2>
+        <p class="nota">Contagem a partir de 7 de dezembro de 2026. A data de GA dos agentes corporativos e de
+          parceiro está prevista só como "fevereiro", sem dia, e a correção do incidente do AFCC Native Voice não
+          tem data; por isso nenhuma das duas entra como linha. As datas de reroteamento dos modelos Gemini 3.6 e
+          3.7 Flash (1º e 31 de março de 2027), confirmadas na <a href="/jornal/salesforce/2026-11-16/">edição nº
+          13</a>, continuam sem reconferência e fora da lista.</p>
+        <div class="linha quente">
+          <div class="dias">0<span>dias</span></div>
+          <div class="oque"><b>Webinar de monetização do 3º tri fiscal 2027 (16h30 de Brasília)</b><time datetime="2026-12-07">7 dez</time></div>
+        </div>
+        <div class="linha quente">
+          <div class="dias">1<span>dia</span></div>
+          <div class="oque"><b>GA de agentes pessoais, do registro de agente e do Agent Identity</b><time datetime="2026-12-08">8 dez</time></div>
+        </div>
+        <div class="linha quente">
+          <div class="dias">7<span>dias</span></div>
+          <div class="oque"><b>Salesforce in Claude previsto para GA</b><time datetime="2026-12-14">14 dez</time></div>
+        </div>
+        <div class="linha morna">
+          <div class="dias">45<span>dias</span></div>
+          <div class="oque"><b>Premium Agentic Security previsto para GA</b><time datetime="2027-01-21">21 jan</time></div>
+        </div>
+        <div class="linha">
+          <div class="dias">91<span>dias</span></div>
+          <div class="oque"><b>Prazo para registrar os agentes pessoais já em uso</b><time datetime="2027-03-08">8 mar</time></div>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  <section class="limites">
+    <h2>O que este jornal não enxerga</h2>
+    <p>Esta edição foi montada só com fontes públicas, e o nível de confiança vem declarado item a item. A janela
+      vai de 30 de novembro, depois das 05h de Brasília (corte da nº 15), até 7 de dezembro, 05h de Brasília.</p>
+    <ul>
+      <li><b>As notas de versão de Marketing Cloud Next, Data 360 e Marketing Cloud Engagement continuaram sem
+        abrir</b>, pelo endereço novo (<code>/s/articleView?id=…&amp;type=5</code>) e pelo antigo
+        (<code>/apex/HTViewHelpDoc?id=…</code>): as duas rotas devolveram a mesma casca de página, sem corpo de
+        nota, e a leitura do changelog consolidado (<code>release-notes.rn_change_log.htm</code>) trouxe de novo
+        "Sorry to interrupt / CSS Error". Por isso nenhum item desta edição vem de nota de versão, e Marketing Cloud
+        Engagement e Marketing Cloud Next ficam sem item próprio.</li>
+      <li><b>O artigo de Known Issue do incidente do AFCC Native Voice</b>
+        (<code>help.salesforce.com/s/issue?id=a02g700000FNXaX</code>) também não abriu; o item se apoia só no
+        registro do incidente.</li>
+      <li><b>A API de incidentes do status oficial foi lida inteira</b> (65 registros, de 4 de novembro a 6 de
+        dezembro). Além dos três registros do último item, a janela teve degradações curtas no serviço central da
+        plataforma, incidentes de MuleSoft e duas interrupções maiores fora do foco deste boletim: em 3 de dezembro,
+        a instância NA225 ficou com processamento de mensagens parado por algumas horas, resolvido com reversão de
+        uma release recente; e no sábado, 6 de dezembro, o data center IA6 perdeu conexões de saída por falha nos
+        servidores de resolução de nomes, afetando login e serviços como Service Cloud Voice das 14h17 às 18h15 UTC
+        (11h17 às 15h15 de Brasília). Nenhum registro de Marketing Cloud dentro da janela.</li>
+      <li><b>admin.salesforce.com</b> respondeu HTTP 403 à leitura da página do blog; a lista de posts foi lida pela
+        API pública do próprio site, e o mais recente é de 24 de novembro, antes da janela. O índice do blog de
+        marketing da Salesforce abriu, mas sem data em nenhum post.</li>
+      <li><b>A página do comunicado de resultado em investor.salesforce.com</b> não abriu por leitura direta (HTTP
+        403), só pela ferramenta de leitura; os números do item foram conferidos no anexo 99.1 do 8-K na SEC, que
+        abriu inteiro.</li>
+      <li><b>Ficaram de fora por não passarem no critério:</b> o balanço de vendas da Cyber Week (3 de dezembro), o
+        Missionforce Foundry para governo (1º de dezembro), os anúncios com a AWS (30 de novembro, incluindo
+        compartilhamento zero copy entre Data 360 e AWS, sem data de disponibilidade nova) e a lista de aquisições
+        do trimestre, que inclui o acordo para comprar a Braze — anunciado em outubro, antes da janela, com
+        fechamento previsto para o ano fiscal de 2028.</li>
+      <li><b>Datas do Spring '27</b> não foram reconferidas nesta sessão e não entram nesta edição.</li>
+      <li><b>Comunicados de Partner Community e de PAM</b> não entram aqui: são canais fechados.</li>
+      <li><b>Nada específico de cliente</b> entra neste jornal, em nenhuma edição. Ele fala de plataforma, não de
+        conta.</li>
+    </ul>
+  </section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <p><strong>Boletim Salesforce</strong> · edição nº 16, publicada em 7 de dezembro de 2026 ·
+      <a href="/jornal/salesforce/">todas as edições</a> · <a href="/jornal/">capa</a></p>
+    <p><strong>Kauê Walter</strong> · Gerente de Marketing e Marketing Cloud Lead na Visum Digital ·
+      Caraguatatuba, São Paulo</p>
+    <p>Página pessoal e profissional. As opiniões e projetos aqui apresentados são de
+      responsabilidade individual e não representam posições de empregadores ou clientes.</p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     BLOCO-MODELO · copie daqui para acrescentar um item à mão
+
+     Cole dentro de <div class="itens">, entre ITENS-INICIO e ITENS-FIM.
+     Troque a palavra "acao" por "preparar" ou "observar" nos DOIS lugares
+     (na classe do article e na classe do span do rótulo).
+     A linha "Conferir" só existe quando a fonte é secundária: apague-a
+     quando a fonte for oficial.
+
+<article class="item acao">
+  <p class="faixa"><span class="rot acao">Ação</span>
+    <span class="rot prazo">N dias</span> Assunto
+    <span class="conf">confiança alta · fonte oficial</span></p>
+  <h3>Manchete do item, curta e afirmativa</h3>
+  <dl class="campos">
+    <div><dt>O que mudou</dt><dd>O fato, com data e nome próprio.</dd></div>
+    <div><dt>Por que importa</dt><dd>A consequência prática, sem adjetivo.</dd></div>
+    <div><dt>O que fazer</dt><dd class="fazer">Prática profissional genérica. Nunca movimento comercial, nunca nome de cliente.</dd></div>
+    <div><dt>Conferir</dt><dd>Onde confirmar antes de isso virar compromisso.</dd></div>
+  </dl>
+  <p class="fontes"><a href="https://">Nome da fonte</a></p>
+</article>
+
+     E uma linha da agenda lateral, para colar dentro de div class="agenda".
+     Use "quente" até 7 dias, "morna" de 8 a 45, e sem classe acima disso:
+
+<div class="linha quente">
+  <div class="dias">N<span>dias</span></div>
+  <div class="oque"><b>O que acontece</b><time datetime="2026-01-01">1 jan</time></div>
+</div>
+
+     ============================================================ -->
+
+<script>
+/* A restauração do tema já rodou no <head>. Aqui só o botão. */
+(function(){
+  var b = document.getElementById('tgl');
+  if(!b) return;
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  function escuroAgora(){
+    var a = document.documentElement.getAttribute('data-theme');
+    return a ? a === 'dark' : mq.matches;
+  }
+  function sincroniza(){ b.setAttribute('aria-pressed', escuroAgora() ? 'true' : 'false'); }
+  sincroniza();
+  if (mq.addEventListener) mq.addEventListener('change', sincroniza);
+  b.addEventListener('click', function(){
+    var novo = escuroAgora() ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', novo);
+    try{ localStorage.setItem('kw-tema', novo); }catch(e){}
+    sincroniza();
+  });
+})();
+</script>
+
+</body>
+</html>
