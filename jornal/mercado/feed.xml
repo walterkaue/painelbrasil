@@ -12,7 +12,15 @@
   <atom:link href="https://kauewalter.com.br/jornal/mercado/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Boletim semanal de macro e negócios: o que órgão oficial divulgou, o que tem data marcada e o que muda mecanicamente para quem vende tecnologia e serviço no Brasil.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 07 Dec 2026 08:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 08:00:00 -0300</lastBuildDate>
+
+  <item>
+    <title>nº 17 — Copom mantém a Selic em 13,75% e o IPCA acelera para 0,36% em novembro; Senado fixa a CBS de 2027 em 10,5% e aprova a PEC do ajuste fiscal</title>
+    <link>https://kauewalter.com.br/jornal/mercado/2026-12-14/</link>
+    <guid isPermaLink="true">https://kauewalter.com.br/jornal/mercado/2026-12-14/</guid>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 -0300</pubDate>
+    <description>Selic mantida em 13,75%, IPCA de 0,36% em novembro, CBS de 2027 fixada em 10,5% pelo Senado, PEC do ajuste fiscal a caminho da Câmara e o projeto da Cide-Digital a caminho da sanção.</description>
+  </item>
 
   <item>
     <title>nº 16 — PIB recua 0,4% no terceiro trimestre e a indústria cai 0,2% em outubro; CMO aprova os 16 relatórios setoriais do Orçamento de 2027; CAE pauta a alíquota da CBS para 8 de dezembro</title>
