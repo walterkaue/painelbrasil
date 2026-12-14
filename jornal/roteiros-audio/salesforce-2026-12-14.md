@@ -1,6 +1,6 @@
 # Roteiro — Boletim Salesforce nº 17, 14/12/2026
 
-**Caracteres:** 741 · **Status:** pendente
+**Caracteres:** 741 · **Status:** gerado — [resumo.mp3](../salesforce/2026-12-14/resumo.mp3), ~54s, voz Rafael Valente, pelo conector ElevenLabs (revisado pelo agente revisor-banca antes de gerar)
 
 Não é o parágrafo do site copiado — reescrito pra soar bem em voz alta, cortado pro orçamento de
 créditos.

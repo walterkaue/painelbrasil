@@ -85,6 +85,15 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
     <a class="prev" href="/jornal/salesforce/2026-12-07/">← Edição anterior · nº 16</a>
   </nav>
 
+  <div class="ouvir" data-ouvir-edicao hidden>
+    <button type="button" class="ouvir-btn">
+      <span class="ouvir-icone" aria-hidden="true" focusable="false"></span>
+      <span class="ouvir-rotulo">Ouvir o resumo</span>
+    </button>
+    <span class="ouvir-tempo" data-ouvir-tempo hidden></span>
+    <audio data-ouvir-audio preload="none" src="/jornal/salesforce/2026-12-14/resumo.mp3"></audio>
+  </div>
+
   <section class="destaque">
     <p class="faixa"><span class="rot acao">Panorama da semana</span>
       <span class="rot prazo">27 dias</span>
@@ -175,10 +184,10 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
             <div><dt>O que mudou</dt><dd>A documentação oficial para desenvolvedores da Salesforce (guia de pacotes
               de segunda geração, versão 264.0) traz a tabela de transição de releases. Para o Spring '27, o início
               do preview é <b>10 de janeiro de 2027</b> e o fim é <b>20 de fevereiro de 2027</b>. Pela definição da
-              própria página, o início do preview é quando as instâncias de sandbox são atualizadas, e o fim é
+              própria página, o início do preview é quando as instâncias de sandbox de preview são atualizadas, e o fim é
               quando todas as instâncias já estão na release GA. Esta edição reconferiu as datas nessa fonte; as
               edições anteriores vinham deixando o Spring '27 de fora por falta de reconferência.</dd></div>
-            <div><dt>Por que importa</dt><dd>É a janela em que sandbox e produção ficam em versões diferentes. Teste
+            <div><dt>Por que importa</dt><dd>É a janela em que sandbox de preview e produção ficam em versões diferentes. Teste
               de regressão de Agentforce, de fluxos e de integrações com Data 360 feito a partir de 10 de janeiro em
               sandbox de instância de preview já roda contra o Spring '27; sandbox em instância sem preview continua
               no Winter '27 até subir junto com a produção.</dd></div>
