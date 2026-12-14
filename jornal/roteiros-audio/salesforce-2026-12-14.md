@@ -1,6 +1,6 @@
 # Roteiro — Boletim Salesforce nº 17, 14/12/2026
 
-**Caracteres:** 730 · **Status:** pendente
+**Caracteres:** 741 · **Status:** pendente
 
 Não é o parágrafo do site copiado — reescrito pra soar bem em voz alta, cortado pro orçamento de
 créditos.
@@ -18,7 +18,7 @@ fechamento desta edição.
 O Agentforce teve duas interrupções, em 8 e 10 de dezembro: em algumas instâncias, não dava para iniciar
 sessão nova de agente. As duas foram resolvidas no mesmo dia.
 
-Para se preparar: o Spring vinte e sete chega aos sandboxes em 10 de janeiro.
+Para se preparar: o Spring vinte e sete chega aos sandboxes de preview em 10 de janeiro.
 
 E o registro de agente pessoal, previsto para 8 de dezembro, ainda não teve confirmação pública. O prazo
 de 8 de março continua valendo.

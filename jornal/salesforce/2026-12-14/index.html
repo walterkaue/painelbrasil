@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Boletim Salesforce nº 17 — 14 de dezembro de 2026 — Kauê Walter</title>
-<meta name="description" content="A correção do upload de áudio de URA no AFCC Native Voice começou a chegar às instâncias afetadas, mas o incidente segue aberto; o Agentforce teve duas interrupções na semana; e o Spring '27 chega aos sandboxes em 10 de janeiro de 2027.">
+<meta name="description" content="A correção do upload de áudio de URA no AFCC Native Voice começou a ser implantada, mas o incidente segue aberto; o Agentforce teve duas interrupções; e o Spring '27 chega aos sandboxes de preview em 10 de janeiro de 2027.">
 <link rel="canonical" href="https://kauewalter.com.br/jornal/salesforce/2026-12-14/">
 <meta name="author" content="Kauê Walter">
 <meta property="og:site_name" content="Kauê Walter">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Boletim Salesforce nº 17 — 14 de dezembro de 2026">
-<meta property="og:description" content="AFCC Native Voice começa a receber a correção do upload de áudio de URA, Agentforce para duas vezes na semana, e o Spring '27 chega aos sandboxes em 10 de janeiro.">
+<meta property="og:description" content="AFCC Native Voice começa a receber a correção do upload de áudio de URA, Agentforce para duas vezes na semana, e o Spring '27 chega aos sandboxes de preview em 10 de janeiro.">
 <meta property="og:url" content="https://kauewalter.com.br/jornal/salesforce/2026-12-14/">
 <meta property="article:published_time" content="2026-12-14">
 <meta property="og:image" content="https://kauewalter.com.br/assets/og-jornal.png">
@@ -68,7 +68,7 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
     <div class="rule">
       <div>
         <p class="kicker"><a href="/jornal/salesforce/">Boletim Salesforce</a> · edição nº 17</p>
-        <h1>A correção do upload de áudio de URA no AFCC Native Voice começou a chegar às instâncias afetadas, mas o incidente segue aberto; o Agentforce teve duas interrupções na semana; e o Spring '27 chega aos sandboxes em 10 de janeiro</h1>
+        <h1>A correção do upload de áudio de URA no AFCC Native Voice começou a ser implantada, mas o incidente segue aberto; o Agentforce teve duas interrupções; e o Spring '27 chega aos sandboxes de preview em 10 de janeiro</h1>
         <p class="sub">Marketing Cloud Engagement, Marketing Cloud Next, Data 360 e Agentforce,
           filtrados por uma pergunta só: isso tem prazo ou muda o jeito de trabalhar?</p>
       </div>
@@ -96,8 +96,8 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
       dadas como resolvidas. O registro principal, porém, seguia "Active" no corte desta edição. Na mesma semana, o
       Agentforce teve duas interrupções de severidade "major", em 8 e 10 de dezembro, em que clientes de algumas
       instâncias não conseguiam iniciar sessão nova de agente; as duas foram resolvidas no mesmo dia.</p>
-    <p>Para o próximo ciclo, a documentação oficial para desenvolvedores marca o preview do Spring '27 nos sandboxes
-      a partir de <b>10 de janeiro de 2027</b>. E a data de 8 de dezembro, prevista para o GA do registro de agente
+    <p>Para o próximo ciclo, a documentação oficial para desenvolvedores marca o preview do Spring '27 nos sandboxes de
+      instâncias de preview a partir de <b>10 de janeiro de 2027</b>. E a data de 8 de dezembro, prevista para o GA do registro de agente
       pessoal, passou sem confirmação pública da Salesforce nas fontes lidas; o prazo de 8 de março de 2027 continua
       no texto oficial. Para Marketing Cloud Engagement, Marketing Cloud Next e Data 360, as notas de versão
       continuaram sem abrir e a API de status não teve registro na janela; o que não deu para ver está no fim da
@@ -120,7 +120,7 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
           <dl class="campos">
             <div><dt>O que mudou</dt><dd>Na API pública do status oficial, o incidente 20004610 — upload de mídia
               nova travado no Media File Management do AFCC Native Voice, tema das edições nº 15 e 16 — ganhou três
-              atualizações depois de uma semana parado. Em 10 de dezembro, às 02h16 UTC (23h16 de 9 de dezembro em
+              atualizações depois de mais de uma semana parado. Em 10 de dezembro, às 02h16 UTC (23h16 de 9 de dezembro em
               Brasília), a Salesforce informou que a implantação da correção estava "em andamento". Em 11 de
               dezembro, às 06h56 UTC (03h56 de Brasília), disse ter implantado a correção em uma das instâncias e
               confirmado que o upload voltou a funcionar ali; às 11h21 UTC (08h21 de Brasília), confirmou mais uma
@@ -150,15 +150,15 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
               Studio, ambos resolvidos. No <b>20004634</b>, em 8 de dezembro, das 16h40 às 23h01 UTC (13h40 às 20h01
               de Brasília), em cinco instâncias, clientes não conseguiam iniciar sessões novas de Agentforce e podiam
               não conseguir abrir o Prompt Builder nem ver os modelos generativos. A Salesforce reiniciou serviços,
-              reverteu um componente de roteamento recente e o ambiente afetado para a release anterior, e implantou
+              começou a reverter um componente de roteamento recente, reverteu o ambiente afetado para a release anterior, e implantou
               uma correção acelerada, que restabeleceu o serviço; a causa ficou como "gatilho suspeito", com
               investigação completa prometida. No <b>20004640</b>, em 10 de dezembro, das 16h19 às 22h19 UTC (13h19
               às 19h19 de Brasília), nas instâncias USA744 e USA1056, o sintoma descrito foi o mesmo — sessões de
               Agentforce que não iniciavam — e a solução também: correção acelerada, que restabeleceu o serviço. O
               registro não liga os dois episódios.</dd></div>
             <div><dt>Por que importa</dt><dd>Nas duas vezes, o que parou foi a abertura de sessão nova, por cerca de
-              seis horas. Agente em produção atendendo cliente ou rodando processo nessas instâncias ficou sem
-              responder nesse intervalo.</dd></div>
+              seis horas. Agente em produção atendendo cliente ou rodando processo nessas instâncias não
+              conseguia abrir conversa nova nesse intervalo.</dd></div>
             <div><dt>O que fazer</dt><dd class="fazer">Se a org está numa das instâncias listadas nos dois registros,
               conferir se alguma conversa ou processo disparado por agente naqueles intervalos precisa ser refeito.
               Fora isso, nada a fazer.</dd></div>
@@ -170,7 +170,7 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
           <p class="faixa"><span class="rot preparar">Preparar</span>
             <span class="rot prazo">27 dias</span> Plataforma · Release Spring '27
             <span class="conf">confiança alta · fonte oficial</span></p>
-          <h3>Spring '27: o preview nos sandboxes começa em 10 de janeiro de 2027, e todas as instâncias estão na versão nova até 20 de fevereiro</h3>
+          <h3>Spring '27: o preview nos sandboxes de instâncias de preview começa em 10 de janeiro de 2027, e todas as instâncias estão na versão nova até 20 de fevereiro</h3>
           <dl class="campos">
             <div><dt>O que mudou</dt><dd>A documentação oficial para desenvolvedores da Salesforce (guia de pacotes
               de segunda geração, versão 264.0) traz a tabela de transição de releases. Para o Spring '27, o início
@@ -179,10 +179,13 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
               quando todas as instâncias já estão na release GA. Esta edição reconferiu as datas nessa fonte; as
               edições anteriores vinham deixando o Spring '27 de fora por falta de reconferência.</dd></div>
             <div><dt>Por que importa</dt><dd>É a janela em que sandbox e produção ficam em versões diferentes. Teste
-              de regressão de Agentforce, de fluxos e de integrações com Data 360 feito em sandbox a partir de 10 de
-              janeiro já roda contra o Spring '27.</dd></div>
-            <div><dt>O que fazer</dt><dd class="fazer">Reservar, a partir de 10 de janeiro, um ciclo de teste em
-              sandbox para o que roda em produção, e acompanhar no status oficial a data de atualização da instância
+              de regressão de Agentforce, de fluxos e de integrações com Data 360 feito a partir de 10 de janeiro em
+              sandbox de instância de preview já roda contra o Spring '27; sandbox em instância sem preview continua
+              no Winter '27 até subir junto com a produção.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Conferir no Sandbox Preview Guide oficial se o sandbox da
+              org está numa instância de preview (e, se não estiver, se ainda dá para mudá-lo antes do prazo de
+              refresh que o guia indica); reservar, a partir de 10 de janeiro, um ciclo de teste nesse sandbox para o
+              que roda em produção, e acompanhar no status oficial a data de atualização da instância
               de produção da org, que fica dentro da janela até 20 de fevereiro. O documento trata das instâncias da
               plataforma e não menciona Marketing Cloud Engagement.</dd></div>
           </dl>
@@ -236,7 +239,7 @@ if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s)
         </div>
         <div class="linha morna">
           <div class="dias">27<span>dias</span></div>
-          <div class="oque"><b>Início do preview do Spring '27 nos sandboxes</b><time datetime="2027-01-10">10 jan</time></div>
+          <div class="oque"><b>Início do preview do Spring '27 nos sandboxes de preview</b><time datetime="2027-01-10">10 jan</time></div>
         </div>
         <div class="linha morna">
           <div class="dias">38<span>dias</span></div>
