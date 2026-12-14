@@ -12,7 +12,15 @@
   <atom:link href="https://kauewalter.com.br/jornal/salesforce/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Boletim semanal sobre Marketing Cloud Engagement, Marketing Cloud Next, Data 360 e Agentforce. Publicado toda segunda-feira, com nível de confiança declarado em cada item.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 07 Dec 2026 08:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 08:00:00 -0300</lastBuildDate>
+
+  <item>
+    <title>nº 17 — A correção do upload de áudio de URA no AFCC Native Voice começou a chegar às instâncias afetadas, mas o incidente segue aberto; o Agentforce teve duas interrupções na semana; e o Spring '27 chega aos sandboxes em 10 de janeiro</title>
+    <link>https://kauewalter.com.br/jornal/salesforce/2026-12-14/</link>
+    <guid isPermaLink="true">https://kauewalter.com.br/jornal/salesforce/2026-12-14/</guid>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 -0300</pubDate>
+    <description>Correção do upload de áudio de URA no AFCC Native Voice em implantação, com duas instâncias resolvidas e o incidente principal ainda aberto; duas interrupções de Agentforce em 8 e 10 de dezembro, já resolvidas; preview do Spring '27 nos sandboxes a partir de 10 de janeiro de 2027; e o registro de agente pessoal, cujo GA previsto para 8 de dezembro não teve confirmação pública, com prazo mantido em 8 de março de 2027.</description>
+  </item>
 
   <item>
     <title>nº 16 — Agente de IA passa a ter registro e preço na Salesforce: o registro de agente pessoal entra em GA em 8 de dezembro, e os agentes pessoais já em uso precisam ser registrados até 8 de março de 2027</title>
