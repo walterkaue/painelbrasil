@@ -12,7 +12,15 @@
   <atom:link href="https://kauewalter.com.br/jornal/mercado/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Boletim semanal de macro e negócios: o que órgão oficial divulgou, o que tem data marcada e o que muda mecanicamente para quem vende tecnologia e serviço no Brasil.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 14 Dec 2026 08:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 08:00:00 -0300</lastBuildDate>
+
+  <item>
+    <title>nº 18 — Banco Central corta para 0,7% a projeção do PIB de 2027; Lei 15.588 cria a Cide-Digital e o Congresso aprova a LDO e o Orçamento de 2027</title>
+    <link>https://kauewalter.com.br/jornal/mercado/2026-12-21/</link>
+    <guid isPermaLink="true">https://kauewalter.com.br/jornal/mercado/2026-12-21/</guid>
+    <pubDate>Mon, 21 Dec 2026 08:00:00 -0300</pubDate>
+    <description>PIB de 2027 projetado em 0,7% pelo Banco Central, Cide-Digital sancionada, LDO e Orçamento de 2027 aprovados e arrecadação de novembro de R$ 253,9 bilhões. 9 itens · 8 com data · 3 com leitura.</description>
+  </item>
 
   <item>
     <title>nº 17 — Copom mantém a Selic em 13,75% e o IPCA acelera para 0,36% em novembro; Senado fixa a CBS de 2027 em 10,5% e Congresso promulga a emenda do ajuste fiscal</title>
