@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boletim Salesforce nº 17 — 14 de dezembro de 2026 — Kauê Walter</title>
+<meta name="description" content="A correção do upload de áudio de URA no AFCC Native Voice começou a ser implantada, mas o incidente segue aberto; o Agentforce teve duas interrupções; e o Spring '27 chega aos sandboxes de preview em 10 de janeiro de 2027.">
+<link rel="canonical" href="https://kauewalter.com.br/jornal/salesforce/2026-12-14/">
+<meta name="author" content="Kauê Walter">
+<meta property="og:site_name" content="Kauê Walter">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Boletim Salesforce nº 17 — 14 de dezembro de 2026">
+<meta property="og:description" content="AFCC Native Voice começa a receber a correção do upload de áudio de URA, Agentforce para duas vezes na semana, e o Spring '27 chega aos sandboxes de preview em 10 de janeiro.">
+<meta property="og:url" content="https://kauewalter.com.br/jornal/salesforce/2026-12-14/">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="og:image" content="https://kauewalter.com.br/assets/og-jornal.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Boletim Salesforce nº 17 — 14 de dezembro de 2026 — A Banca">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Boletim Salesforce nº 17 — 14 de dezembro de 2026">
+<meta name="twitter:description" content="Correção do AFCC Native Voice em implantação, duas interrupções do Agentforce e o preview do Spring '27 a partir de 10 de janeiro de 2027.">
+<meta name="twitter:image" content="https://kauewalter.com.br/assets/og-jornal.png">
+<link rel="icon" href="/assets/kw.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Boletim Salesforce — RSS" href="/jornal/salesforce/feed.xml">
+<script>
+/* Tema antes da primeira pintura — mesma chave do resto do site. */
+(function(){try{var s=localStorage.getItem('kw-tema');
+if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s);}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:SOFT,WONK,opsz,wght@0..100,0..1,9..144,100..900&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="/assets/kw.css">
+<link rel="stylesheet" href="/assets/jornal.css">
+<script src="/assets/ouvir.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="/"><span class="mark">KW</span> Kauê Walter</a>
+    <nav>
+      <a href="/">Carreira</a>
+      <a href="/jornal/" aria-current="page">A Banca</a>
+      <a href="/biblioteca/">Biblioteca</a>
+      <a href="/#contato">Contato</a>
+      <button class="tgl" id="tgl" type="button" aria-pressed="false"
+              aria-label="Alternar entre tema claro e escuro">Tema</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="w">
+
+  <nav class="cadernos" aria-label="Cadernos do jornal">
+    <a class="capa" href="/jornal/">← Capa</a>
+    <a class="cad" href="/jornal/salesforce/" aria-current="page">Salesforce</a>
+    <a class="cad" href="/jornal/mercado/">Mercado</a>
+  </nav>
+
+
+  <header class="jornal-head">
+    <div class="rule">
+      <div>
+        <p class="kicker"><a href="/jornal/salesforce/">Boletim Salesforce</a> · edição nº 17</p>
+        <h1>A correção do upload de áudio de URA no AFCC Native Voice começou a ser implantada, mas o incidente segue aberto; o Agentforce teve duas interrupções; e o Spring '27 chega aos sandboxes de preview em 10 de janeiro</h1>
+        <p class="sub">Marketing Cloud Engagement, Marketing Cloud Next, Data 360 e Agentforce,
+          filtrados por uma pergunta só: isso tem prazo ou muda o jeito de trabalhar?</p>
+      </div>
+      <p class="carimbo">
+        <b>Segunda, 14 dez 2026</b>
+        Corte: 14 dez, 05h BRT<br>
+        4 itens · 2 com prazo<br>
+        <span class="foco">MCE · MC Next · Data 360 · Agentforce</span>
+      </p>
+    </div>
+  </header>
+
+  <nav class="nav-edicoes" aria-label="Navegar entre edições">
+    <a class="prev" href="/jornal/salesforce/2026-12-07/">← Edição anterior · nº 16</a>
+    <a class="next" href="/jornal/salesforce/2026-12-21/">Próxima edição · nº 18 →</a>
+  </nav>
+
+  <div class="ouvir" data-ouvir-edicao hidden>
+    <button type="button" class="ouvir-btn">
+      <span class="ouvir-icone" aria-hidden="true" focusable="false"></span>
+      <span class="ouvir-rotulo">Ouvir o resumo</span>
+    </button>
+    <span class="ouvir-tempo" data-ouvir-tempo hidden></span>
+    <audio data-ouvir-audio preload="none" src="/jornal/salesforce/2026-12-14/resumo.mp3"></audio>
+  </div>
+
+  <section class="destaque">
+    <p class="faixa"><span class="rot acao">Panorama da semana</span>
+      <span class="rot prazo">27 dias</span>
+      <span class="conf">confiança alta · fonte oficial</span></p>
+    <h2>Semana de status, não de anúncio: a correção do AFCC Native Voice começou a ser implantada, o Agentforce parou duas vezes em parte das instâncias, e o calendário do Spring '27 está publicado</h2>
+    <p>O incidente que trava o upload de mídia nova no Agentforce Contact Center (AFCC) Native Voice desde 23 de
+      novembro — pendência das duas últimas edições — saiu da espera: na noite de 9 de dezembro, horário de
+      Brasília, a Salesforce informou que a implantação da correção estava em andamento, e duas instâncias já foram
+      dadas como resolvidas. O registro principal, porém, seguia "Active" no corte desta edição. Na mesma semana, o
+      Agentforce teve duas interrupções de severidade "major", em 8 e 10 de dezembro, em que clientes de algumas
+      instâncias não conseguiam iniciar sessão nova de agente; as duas foram resolvidas no mesmo dia.</p>
+    <p>Para o próximo ciclo, a documentação oficial para desenvolvedores marca o preview do Spring '27 nos sandboxes de
+      instâncias de preview a partir de <b>10 de janeiro de 2027</b>. E a data de 8 de dezembro, prevista para o GA do registro de agente
+      pessoal, passou sem confirmação pública da Salesforce nas fontes lidas; o prazo de 8 de março de 2027 continua
+      no texto oficial. Para Marketing Cloud Engagement, Marketing Cloud Next e Data 360, as notas de versão
+      continuaram sem abrir e a API de status não teve registro na janela; o que não deu para ver está no fim da
+      página.</p>
+  </section>
+
+  <div class="colunas">
+
+    <div>
+      <p class="divisor">Itens da semana</p>
+      <div class="itens">
+      <!-- ITENS-INICIO — para acrescentar um item à mão, copie o bloco-modelo
+           que está comentado no fim deste arquivo e cole aqui dentro. -->
+
+        <article class="item observar">
+          <p class="faixa"><span class="rot observar">Observar</span>
+            <span class="rot prazo">em aberto</span> Agentforce · Contact Center · Status
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>AFCC Native Voice: a correção do upload de mídia começou a ser implantada e duas instâncias foram dadas como resolvidas, mas o incidente principal segue aberto</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>Na API pública do status oficial, o incidente 20004610 — upload de mídia
+              nova travado no Media File Management do AFCC Native Voice, tema das edições nº 15 e 16 — ganhou três
+              atualizações depois de mais de uma semana parado. Em 10 de dezembro, às 02h16 UTC (23h16 de 9 de dezembro em
+              Brasília), a Salesforce informou que a implantação da correção estava "em andamento". Em 11 de
+              dezembro, às 06h56 UTC (03h56 de Brasília), disse ter implantado a correção em uma das instâncias e
+              confirmado que o upload voltou a funcionar ali; às 11h21 UTC (08h21 de Brasília), confirmou mais uma
+              instância e disse que segue implantando nas demais. As duas instâncias corrigidas ganharam registros
+              próprios, já dados como resolvidos: 20004641 (ISR4S), com fim do impacto em 9 de dezembro às 23h37 UTC
+              (20h37 de Brasília), e 20004642 (USA950S), às 23h47 UTC (20h47 de Brasília). O registro principal, com
+              13 instâncias listadas, continuava "Active" e sem horário de fim na leitura feita antes do corte
+              desta edição, em 14 de dezembro às 07h04 UTC (04h04 de Brasília).</dd></div>
+            <div><dt>Por que importa</dt><dd>Pela primeira vez desde 23 de novembro, há correção em produção, e não
+              só testada. A implantação é instância por instância e sem previsão de término publicada, então quem
+              está numa instância ainda listada continua parado na configuração de URA.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Quem opera AFCC Native Voice: conferir se a instância da org
+              ainda aparece no incidente 20004610 ou se ganhou registro próprio de resolução, e testar o upload de
+              novo quando a instância sair da lista. O artigo de Known Issue citado no incidente continua sendo a
+              referência oficial.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://api.status.salesforce.com/v1/incidents">Salesforce Trust Status · API de incidentes (20004610, 20004641, 20004642)</a></p>
+        </article>
+
+        <article class="item observar">
+          <p class="faixa"><span class="rot observar">Observar</span>
+            <span class="rot prazo">encerrado</span> Agentforce · Prompt Builder · Status
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>Agentforce teve duas interrupções de severidade "major" na semana, em 8 e 10 de dezembro: clientes de algumas instâncias não conseguiam iniciar sessão nova de agente</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>A API do status oficial registrou dois incidentes de Agentforce e Prompt
+              Studio, ambos resolvidos. No <b>20004634</b>, em 8 de dezembro, das 16h40 às 23h01 UTC (13h40 às 20h01
+              de Brasília), em cinco instâncias, clientes não conseguiam iniciar sessões novas de Agentforce e podiam
+              não conseguir abrir o Prompt Builder nem ver os modelos generativos. A Salesforce reiniciou serviços,
+              começou a reverter um componente de roteamento recente, reverteu o ambiente afetado para a release anterior, e implantou
+              uma correção acelerada, que restabeleceu o serviço; a causa ficou como "gatilho suspeito", com
+              investigação completa prometida. No <b>20004640</b>, em 10 de dezembro, das 16h19 às 22h19 UTC (13h19
+              às 19h19 de Brasília), nas instâncias USA744 e USA1056, o sintoma descrito foi o mesmo — sessões de
+              Agentforce que não iniciavam — e a solução também: correção acelerada, que restabeleceu o serviço. O
+              registro não liga os dois episódios.</dd></div>
+            <div><dt>Por que importa</dt><dd>Nas duas vezes, o que parou foi a abertura de sessão nova, por cerca de
+              seis horas. Agente em produção atendendo cliente ou rodando processo nessas instâncias não
+              conseguia abrir conversa nova nesse intervalo.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Se a org está numa das instâncias listadas nos dois registros,
+              conferir se alguma conversa ou processo disparado por agente naqueles intervalos precisa ser refeito.
+              Fora isso, nada a fazer.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://api.status.salesforce.com/v1/incidents">Salesforce Trust Status · API de incidentes (20004634, 20004640)</a></p>
+        </article>
+
+        <article class="item preparar">
+          <p class="faixa"><span class="rot preparar">Preparar</span>
+            <span class="rot prazo">27 dias</span> Plataforma · Release Spring '27
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>Spring '27: o preview nos sandboxes de instâncias de preview começa em 10 de janeiro de 2027, e todas as instâncias estão na versão nova até 20 de fevereiro</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>A documentação oficial para desenvolvedores da Salesforce (guia de pacotes
+              de segunda geração, versão 264.0) traz a tabela de transição de releases. Para o Spring '27, o início
+              do preview é <b>10 de janeiro de 2027</b> e o fim é <b>20 de fevereiro de 2027</b>. Pela definição da
+              própria página, o início do preview é quando as instâncias de sandbox de preview são atualizadas, e o fim é
+              quando todas as instâncias já estão na release GA. Esta edição reconferiu as datas nessa fonte; as
+              edições anteriores vinham deixando o Spring '27 de fora por falta de reconferência.</dd></div>
+            <div><dt>Por que importa</dt><dd>É a janela em que sandbox de preview e produção ficam em versões diferentes. Teste
+              de regressão de Agentforce, de fluxos e de integrações com Data 360 feito a partir de 10 de janeiro em
+              sandbox de instância de preview já roda contra o Spring '27; sandbox em instância sem preview continua
+              no Winter '27 até subir junto com a produção.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Conferir no Sandbox Preview Guide oficial se o sandbox da
+              org está numa instância de preview (e, se não estiver, se ainda dá para mudá-lo antes do prazo de
+              refresh que o guia indica); reservar, a partir de 10 de janeiro, um ciclo de teste nesse sandbox para o
+              que roda em produção, e acompanhar no status oficial a data de atualização da instância
+              de produção da org, que fica dentro da janela até 20 de fevereiro. O documento trata das instâncias da
+              plataforma e não menciona Marketing Cloud Engagement.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://developer.salesforce.com/docs/atlas.en-us.264.0.pkg2_dev.meta/pkg2_dev/sfdx_dev_dev2gp_target_release_version.htm">Salesforce Developers · Target a Specific Release for Your Second-Generation Managed Packages During Salesforce Release Transitions</a></p>
+        </article>
+
+        <article class="item acao">
+          <p class="faixa"><span class="rot acao">Ação</span>
+            <span class="rot prazo">84 dias</span> Agentforce · Plataforma · Agentes externos
+            <span class="conf">confiança média · fonte oficial sem atualização</span></p>
+          <h3>Registro de agente pessoal: a data de GA de 8 de dezembro passou sem confirmação pública da Salesforce, e o prazo de 8 de março de 2027 para registrar os agentes já em uso continua no texto oficial</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>Pendência da edição nº 16. O texto oficial "How Agents Will Work with
+              Salesforce, and What It Will Cost", de 2 de dezembro, foi relido nesta edição e não tem nota de
+              atualização: segue dizendo que agentes pessoais e o registro de agente entram em GA em 8 de dezembro,
+              que o Salesforce in Claude está previsto para GA em 14 de dezembro e que quem já usa agente pessoal tem
+              até 8 de março de 2027 para registrá-lo. Nenhuma fonte oficial lida nesta sessão — newsroom, blog de
+              admins, blog de desenvolvedores, notas de versão — confirmou que o GA de 8 de dezembro aconteceu. O que
+              saiu na janela foi um texto do blog oficial de admins, em 10 de dezembro, sobre como os usuários
+              trabalham com o Salesforce in Claude: o plugin de Sales Cloud traz cerca de 40 skills padrão, e o
+              usuário se conecta com as próprias credenciais da Salesforce depois que o admin habilita o plugin; o
+              texto não fala em data de GA.</dd></div>
+            <div><dt>Por que importa</dt><dd>A regra e o prazo não mudaram, mas a confirmação de que o registro já
+              está disponível, que é o ponto de partida do inventário, ainda não apareceu publicamente. Por isso a
+              confiança deste item é média: o calendário é oficial, a execução dele não foi vista.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Conferir no Setup da própria org se o registro de agente já
+              aparece, e manter o inventário de agentes pessoais em uso (plugins de assistente, conexões MCP) para
+              registrar antes de 8 de março de 2027.</dd></div>
+            <div><dt>Conferir</dt><dd>A disponibilidade efetiva do registro de agente e do Salesforce in Claude nas
+              notas de versão ou no Setup da org, antes de tratar o GA como fato.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://www.salesforce.com/news/stories/agents-pricing-packaging-update/">Salesforce News · How Agents Will Work with Salesforce, and What It Will Cost (2 dez 2026)</a> ·
+            <a href="https://admin.salesforce.com/blog/2026/salesforce-in-claude-from-10-tabs-to-1-chat-with-aiforce-skills">Salesforce Admins · Salesforce in Claude: From 10 Tabs to 1 Chat with AIforce Skills (10 dez 2026)</a></p>
+        </article>
+
+      <!-- ITENS-FIM -->
+      </div>
+    </div>
+
+    <aside>
+      <div class="agenda">
+        <h2>Agenda</h2>
+        <p class="nota">Contagem a partir de 14 de dezembro de 2026. A data de GA dos agentes corporativos e de
+          parceiro está prevista só como "fevereiro", sem dia, e a correção do incidente do AFCC Native Voice não
+          tem data de término; por isso nenhuma das duas entra como linha. As datas de reroteamento dos modelos
+          Gemini 3.6 e 3.7 Flash (1º e 31 de março de 2027), confirmadas na <a href="/jornal/salesforce/2026-11-16/">edição
+          nº 13</a>, continuam sem reconferência e fora da lista.</p>
+        <div class="linha quente">
+          <div class="dias">0<span>dias</span></div>
+          <div class="oque"><b>Salesforce in Claude previsto para GA</b><time datetime="2026-12-14">14 dez</time></div>
+        </div>
+        <div class="linha morna">
+          <div class="dias">27<span>dias</span></div>
+          <div class="oque"><b>Início do preview do Spring '27 nos sandboxes de preview</b><time datetime="2027-01-10">10 jan</time></div>
+        </div>
+        <div class="linha morna">
+          <div class="dias">38<span>dias</span></div>
+          <div class="oque"><b>Premium Agentic Security previsto para GA</b><time datetime="2027-01-21">21 jan</time></div>
+        </div>
+        <div class="linha">
+          <div class="dias">68<span>dias</span></div>
+          <div class="oque"><b>Fim do preview: todas as instâncias no Spring '27</b><time datetime="2027-02-20">20 fev</time></div>
+        </div>
+        <div class="linha">
+          <div class="dias">84<span>dias</span></div>
+          <div class="oque"><b>Prazo para registrar os agentes pessoais já em uso</b><time datetime="2027-03-08">8 mar</time></div>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  <section class="limites">
+    <h2>O que este jornal não enxerga</h2>
+    <p>Esta edição foi montada só com fontes públicas, e o nível de confiança vem declarado item a item. A janela
+      vai de 7 de dezembro, depois das 05h de Brasília (corte da nº 16), até 14 de dezembro, 05h de Brasília.</p>
+    <ul>
+      <li><b>As notas de versão de Marketing Cloud Next, Data 360 e Marketing Cloud Engagement continuaram sem
+        abrir.</b> As de Marketing Cloud Next e Marketing Cloud Engagement e o changelog consolidado
+        (<code>release-notes.rn_change_log.htm</code>) trouxeram de novo só "Sorry to interrupt / CSS Error". A de
+        Data 360, pela rota antiga (<code>/apex/HTViewHelpDoc?id=…</code>), abriu apenas o sumário das notas do
+        Winter '27, sem corpo de nota. Por isso nenhum item desta edição vem de nota de versão, e Marketing Cloud
+        Engagement, Marketing Cloud Next e Data 360 ficam sem item próprio.</li>
+      <li><b>O artigo de Known Issue do incidente do AFCC Native Voice</b>
+        (<code>help.salesforce.com/s/issue?id=a02g700000FNXaX</code>) continuou sem abrir; o item se apoia só nos
+        registros de incidente.</li>
+      <li><b>A API de incidentes do status oficial foi lida inteira</b> (58 registros, de 6 de novembro a 14 de
+        dezembro), às 07h04 UTC de 14 de dezembro (04h04 de Brasília). Nenhum registro de Marketing Cloud ou de Data
+        360 dentro da janela. Fora do foco deste boletim, a semana teve: atraso de até cinco minutos para sair do
+        console Lightning em 7 de dezembro, das 18h14 às 21h10 UTC (15h14 às 18h10 de Brasília), em 13 instâncias;
+        atraso na sincronização e no envio de e-mail pelo Einstein Activity Capture, Inbox, Momentum e Engagement
+        Agent para quem usa certos provedores de e-mail de terceiros, de 8 de dezembro às 16h17 UTC até 9 de
+        dezembro às 02h00 UTC (13h17 às 23h00 de 8 de dezembro em Brasília); uma interrupção de Service Cloud
+        Messaging Channels de 11 de dezembro às 22h40 UTC até 12 de dezembro às 02h40 UTC (19h40 às 23h40 de 11 de
+        dezembro em Brasília); e dois incidentes de MuleSoft (CloudHub 2.0 em 12 de dezembro e Runtime Manager, este
+        encerrado em 14 de dezembro às 05h33 UTC, 02h33 de Brasília), além de degradações curtas no serviço central
+        da plataforma.</li>
+      <li><b>admin.salesforce.com</b> respondeu HTTP 403 à leitura direta das páginas; a lista de posts e o texto
+        do post citado foram lidos pela API pública do próprio site. Além dele, a janela teve um post sobre o
+        Agentforce Coworker (9 de dezembro) e um podcast sobre Agentforce Vibes (10 de dezembro), sem data ou
+        mudança que passe no critério.</li>
+      <li><b>A newsroom oficial</b> não publicou nada da janela que passe no critério: houve uma pesquisa sobre IA
+        em pequenas e médias empresas (8 de dezembro), dicas de uso do Slackbot (7 de dezembro) e uma história de
+        cliente, que este jornal não cobre.</li>
+      <li><b>A lista de comunicados em investor.salesforce.com</b> não carregou (ficou em "Loading"). Na SEC, a
+        lista de documentos da Salesforce não tem 8-K dentro da janela; só formulários de negociação de ações por
+        executivos, fora do foco.</li>
+      <li><b>Cobertura secundária sobre o registro de agente</b> (TechRepublic e outros) foi vista, mas nenhuma
+        trazia confirmação de que o GA de 8 de dezembro aconteceu, e nada dela entrou como fato.</li>
+      <li><b>Ficou de fora por falta de data confirmada:</b> a página de produto do Marketing Cloud Engagement anuncia
+        um evento online em "16 de dezembro" sobre busca e descoberta por IA, sem informar o ano nem o horário.</li>
+      <li><b>Comunicados de Partner Community e de PAM</b> não entram aqui: são canais fechados.</li>
+      <li><b>Nada específico de cliente</b> entra neste jornal, em nenhuma edição. Ele fala de plataforma, não de
+        conta.</li>
+    </ul>
+  </section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <p><strong>Boletim Salesforce</strong> · edição nº 17, publicada em 14 de dezembro de 2026 ·
+      <a href="/jornal/salesforce/">todas as edições</a> · <a href="/jornal/">capa</a></p>
+    <p><strong>Kauê Walter</strong> · Gerente de Marketing e Marketing Cloud Lead na Visum Digital ·
+      Caraguatatuba, São Paulo</p>
+    <p>Página pessoal e profissional. As opiniões e projetos aqui apresentados são de
+      responsabilidade individual e não representam posições de empregadores ou clientes.</p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     BLOCO-MODELO · copie daqui para acrescentar um item à mão
+
+     Cole dentro de <div class="itens">, entre ITENS-INICIO e ITENS-FIM.
+     Troque a palavra "acao" por "preparar" ou "observar" nos DOIS lugares
+     (na classe do article e na classe do span do rótulo).
+     A linha "Conferir" só existe quando a fonte é secundária: apague-a
+     quando a fonte for oficial.
+
+<article class="item acao">
+  <p class="faixa"><span class="rot acao">Ação</span>
+    <span class="rot prazo">N dias</span> Assunto
+    <span class="conf">confiança alta · fonte oficial</span></p>
+  <h3>Manchete do item, curta e afirmativa</h3>
+  <dl class="campos">
+    <div><dt>O que mudou</dt><dd>O fato, com data e nome próprio.</dd></div>
+    <div><dt>Por que importa</dt><dd>A consequência prática, sem adjetivo.</dd></div>
+    <div><dt>O que fazer</dt><dd class="fazer">Prática profissional genérica. Nunca movimento comercial, nunca nome de cliente.</dd></div>
+    <div><dt>Conferir</dt><dd>Onde confirmar antes de isso virar compromisso.</dd></div>
+  </dl>
+  <p class="fontes"><a href="https://">Nome da fonte</a></p>
+</article>
+
+     E uma linha da agenda lateral, para colar dentro de div class="agenda".
+     Use "quente" até 7 dias, "morna" de 8 a 45, e sem classe acima disso:
+
+<div class="linha quente">
+  <div class="dias">N<span>dias</span></div>
+  <div class="oque"><b>O que acontece</b><time datetime="2026-01-01">1 jan</time></div>
+</div>
+
+     ============================================================ -->
+
+<script>
+/* A restauração do tema já rodou no <head>. Aqui só o botão. */
+(function(){
+  var b = document.getElementById('tgl');
+  if(!b) return;
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  function escuroAgora(){
+    var a = document.documentElement.getAttribute('data-theme');
+    return a ? a === 'dark' : mq.matches;
+  }
+  function sincroniza(){ b.setAttribute('aria-pressed', escuroAgora() ? 'true' : 'false'); }
+  sincroniza();
+  if (mq.addEventListener) mq.addEventListener('change', sincroniza);
+  b.addEventListener('click', function(){
+    var novo = escuroAgora() ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', novo);
+    try{ localStorage.setItem('kw-tema', novo); }catch(e){}
+    sincroniza();
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -12,7 +12,39 @@
   <atom:link href="https://kauewalter.com.br/jornal/mercado/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Boletim semanal de macro e negócios: o que órgão oficial divulgou, o que tem data marcada e o que muda mecanicamente para quem vende tecnologia e serviço no Brasil.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 08:00:00 -0300</lastBuildDate>
+
+  <item>
+    <title>nº 18 — Banco Central corta para 0,7% a projeção do PIB de 2027; Lei 15.588 cria a Cide-Digital e o Congresso aprova a LDO e o Orçamento de 2027</title>
+    <link>https://kauewalter.com.br/jornal/mercado/2026-12-21/</link>
+    <guid isPermaLink="true">https://kauewalter.com.br/jornal/mercado/2026-12-21/</guid>
+    <pubDate>Mon, 21 Dec 2026 08:00:00 -0300</pubDate>
+    <description>PIB de 2027 projetado em 0,7% pelo Banco Central, Cide-Digital sancionada, LDO e Orçamento de 2027 aprovados e arrecadação de novembro de R$ 253,9 bilhões. 9 itens · 8 com data · 3 com leitura.</description>
+  </item>
+
+  <item>
+    <title>nº 17 — Copom mantém a Selic em 13,75% e o IPCA acelera para 0,36% em novembro; Senado fixa a CBS de 2027 em 10,5% e Congresso promulga a emenda do ajuste fiscal</title>
+    <link>https://kauewalter.com.br/jornal/mercado/2026-12-14/</link>
+    <guid isPermaLink="true">https://kauewalter.com.br/jornal/mercado/2026-12-14/</guid>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 -0300</pubDate>
+    <description>Selic mantida em 13,75%, IPCA de 0,36% em novembro, CBS de 2027 fixada em 10,5% pelo Senado, emenda do ajuste fiscal promulgada e o projeto da Cide-Digital a caminho da sanção.</description>
+  </item>
+
+  <item>
+    <title>nº 16 — PIB recua 0,4% no terceiro trimestre e a indústria cai 0,2% em outubro; CMO aprova os 16 relatórios setoriais do Orçamento de 2027; CAE pauta a alíquota da CBS para 8 de dezembro</title>
+    <link>https://kauewalter.com.br/jornal/mercado/2026-12-07/</link>
+    <guid isPermaLink="true">https://kauewalter.com.br/jornal/mercado/2026-12-07/</guid>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 -0300</pubDate>
+    <description>PIB recua 0,4% no 3º trimestre, indústria cai 0,2% em outubro, CMO aprova a etapa setorial do Orçamento de 2027 e a CAE pauta a alíquota da CBS para 8 de dezembro, véspera do Copom.</description>
+  </item>
+
+  <item>
+    <title>nº 15 — CMO aprova os relatórios da receita e preliminar do Orçamento de 2027, a prévia da inflação desacelera para 0,22% e o desemprego iguala a mínima de 5,1%; a Receita abre consulta sobre tributação de dividendos até 9 de dezembro</title>
+    <link>https://kauewalter.com.br/jornal/mercado/2026-11-30/</link>
+    <guid isPermaLink="true">https://kauewalter.com.br/jornal/mercado/2026-11-30/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 -0300</pubDate>
+    <description>Orçamento de 2027 passa pela primeira etapa na CMO, prévia da inflação desacelera para 0,22%, desemprego iguala a mínima de 5,1% e a Receita abre consulta sobre tributação de dividendos até 9 de dezembro.</description>
+  </item>
 
   <item>
     <title>nº 14 — Hoje é o último prazo para apresentar emendas ao Orçamento de 2027, enquanto o Senado recebe do TCU o cálculo de 11,3% para a alíquota de referência da CBS e tem até 15 de dezembro para decidir se mantém o número, a Receita Federal confirma que o perdão da dívida do INSS do MEI será automático a partir de janeiro, publica pela primeira vez no GitHub o código-fonte da calculadora de tributos da reforma, e o programa de autorregularização de grandes contribuintes já supera, antes do fim do ano, o total arrecadado em todo o 2025</title>

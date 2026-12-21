@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boletim Salesforce nº 18 — 21 de dezembro de 2026 — Kauê Walter</title>
+<meta name="description" content="Quem quer sandbox no preview do Spring '27 tem até 7 de janeiro para o refresh; o Campaign Agent entra em GA no Marketing Cloud Next; e o Salesforce in Claude chega a GA com skills de marketing.">
+<link rel="canonical" href="https://kauewalter.com.br/jornal/salesforce/2026-12-21/">
+<meta name="author" content="Kauê Walter">
+<meta property="og:site_name" content="Kauê Walter">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Boletim Salesforce nº 18 — 21 de dezembro de 2026">
+<meta property="og:description" content="Prazo de 7 de janeiro para levar o sandbox ao preview do Spring '27, Campaign Agent em GA no Marketing Cloud Next e Salesforce in Claude em GA com skills de marketing.">
+<meta property="og:url" content="https://kauewalter.com.br/jornal/salesforce/2026-12-21/">
+<meta property="article:published_time" content="2026-12-21">
+<meta property="og:image" content="https://kauewalter.com.br/assets/og-jornal.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Boletim Salesforce nº 18 — 21 de dezembro de 2026 — A Banca">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Boletim Salesforce nº 18 — 21 de dezembro de 2026">
+<meta name="twitter:description" content="Refresh de sandbox até 7 de janeiro para o preview do Spring '27, Campaign Agent em GA no Marketing Cloud Next e Salesforce in Claude em GA.">
+<meta name="twitter:image" content="https://kauewalter.com.br/assets/og-jornal.png">
+<link rel="icon" href="/assets/kw.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Boletim Salesforce — RSS" href="/jornal/salesforce/feed.xml">
+<script>
+/* Tema antes da primeira pintura — mesma chave do resto do site. */
+(function(){try{var s=localStorage.getItem('kw-tema');
+if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s);}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:SOFT,WONK,opsz,wght@0..100,0..1,9..144,100..900&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="/assets/kw.css">
+<link rel="stylesheet" href="/assets/jornal.css">
+<script src="/assets/ouvir.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="/"><span class="mark">KW</span> Kauê Walter</a>
+    <nav>
+      <a href="/">Carreira</a>
+      <a href="/jornal/" aria-current="page">A Banca</a>
+      <a href="/biblioteca/">Biblioteca</a>
+      <a href="/#contato">Contato</a>
+      <button class="tgl" id="tgl" type="button" aria-pressed="false"
+              aria-label="Alternar entre tema claro e escuro">Tema</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="w">
+
+  <nav class="cadernos" aria-label="Cadernos do jornal">
+    <a class="capa" href="/jornal/">← Capa</a>
+    <a class="cad" href="/jornal/salesforce/" aria-current="page">Salesforce</a>
+    <a class="cad" href="/jornal/mercado/">Mercado</a>
+  </nav>
+
+
+  <header class="jornal-head">
+    <div class="rule">
+      <div>
+        <p class="kicker"><a href="/jornal/salesforce/">Boletim Salesforce</a> · edição nº 18</p>
+        <h1>Spring '27: quem quer o sandbox no preview tem até 7 de janeiro para o refresh; o Campaign Agent entra em GA no Marketing Cloud Next; e o Salesforce in Claude chega a GA com skills de marketing</h1>
+        <p class="sub">Marketing Cloud Engagement, Marketing Cloud Next, Data 360 e Agentforce,
+          filtrados por uma pergunta só: isso tem prazo ou muda o jeito de trabalhar?</p>
+      </div>
+      <p class="carimbo">
+        <b>Segunda, 21 dez 2026</b>
+        Corte: 21 dez, 05h BRT<br>
+        6 itens · 2 com prazo<br>
+        <span class="foco">MCE · MC Next · Data 360 · Agentforce</span>
+      </p>
+    </div>
+  </header>
+
+  <nav class="nav-edicoes" aria-label="Navegar entre edições">
+    <a class="prev" href="/jornal/salesforce/2026-12-14/">← Edição anterior · nº 17</a>
+  </nav>
+
+  <div class="ouvir" data-ouvir-edicao hidden>
+    <button type="button" class="ouvir-btn">
+      <span class="ouvir-icone" aria-hidden="true" focusable="false"></span>
+      <span class="ouvir-rotulo">Ouvir o resumo</span>
+    </button>
+    <span class="ouvir-tempo" data-ouvir-tempo hidden></span>
+    <audio data-ouvir-audio preload="none" src="/jornal/salesforce/2026-12-21/resumo.mp3"></audio>
+  </div>
+
+  <section class="destaque">
+    <p class="faixa"><span class="rot acao">Panorama da semana</span>
+      <span class="rot prazo">17 dias</span>
+      <span class="conf">confiança alta · fonte oficial</span></p>
+    <h2>Semana de calendário e de anúncio: o Spring '27 ganhou datas para admin, a Marketing Cloud lançou o Campaign Agent no MC Next, e o Salesforce in Claude saiu do "previsto"</h2>
+    <p>O blog oficial de admins publicou, em 14 de dezembro, o calendário do
+      Spring '27 para quem administra org: sandbox que não está escalado para o preview precisa de refresh até
+      <b>7 de janeiro, às 18h do Pacífico (23h de Brasília)</b>, e o texto põe o início do preview em 8 de janeiro;
+      a documentação para desenvolvedores citada na nº 17 trazia 10 de janeiro. Em 16 de
+      dezembro, a newsroom anunciou a ampliação da Marketing Cloud: o Campaign Agent está em GA no Marketing Cloud
+      Next, e duas funções de Data 360 para montar público a partir de uma meta estão previstas em beta para
+      fevereiro de 2027.</p>
+    <p>Na véspera, 15 de dezembro, o Salesforce in Claude, que a nº 17 dava como "previsto para GA", foi anunciado
+      em GA, agora com conjuntos de skills para marketing, receita e commerce. O registro de agente ganhou passo a
+      passo oficial, mas ainda sem confirmação explícita de GA; e, entre 18 e 19 de dezembro, um incidente impediu
+      parte dos clientes de criar ou registrar agentes. Pelo status oficial, a semana também teve falhas curtas em
+      CloudPages do Marketing Cloud Engagement e em consultas do Data 360, e o incidente do AFCC Native Voice
+      segue aberto.</p>
+  </section>
+
+  <div class="colunas">
+
+    <div>
+      <p class="divisor">Itens da semana</p>
+      <div class="itens">
+      <!-- ITENS-INICIO — para acrescentar um item à mão, copie o bloco-modelo
+           que está comentado no fim deste arquivo e cole aqui dentro. -->
+
+        <article class="item acao">
+          <p class="faixa"><span class="rot acao">Ação</span>
+            <span class="rot prazo">17 dias</span> Plataforma · Release Spring '27
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>Spring '27: sandbox fora do preview precisa de refresh até 7 de janeiro, às 23h de Brasília, para receber a versão nova antes da produção</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>O blog oficial de admins da Salesforce publicou em 14 de dezembro (13h30 de
+              Brasília, depois do corte da nº 17) o calendário do Spring '27 para admins: 17 de dezembro, org de
+              pré-release (Developer Edition) aberta para inscrição; 21 de dezembro, notas de versão para revisar;
+              <b>7 de janeiro, antes das 18h do horário do Pacífico</b> (23h de Brasília), prazo para fazer o refresh
+              do sandbox que não está escalado para o preview; 8 de janeiro, início do preview nos sandboxes; e 15 de
+              janeiro, 5 de fevereiro e 20 de fevereiro como as datas em que o Spring '27 chega às instâncias de
+              produção, conforme o calendário de manutenção de cada uma. A data de início do preview é diferente da
+              usada na nº 17: a tabela da documentação para desenvolvedores (guia de pacotes de segunda geração,
+              versão 264.0) trazia 10 de janeiro de 2027 (possivelmente início e fim da mesma janela, o que nenhuma das duas fontes diz). Essa página respondeu HTTP 403 nesta edição e não pôde ser
+              reconferida.</dd></div>
+            <div><dt>Por que importa</dt><dd>Pelo texto, é o refresh que leva o sandbox de um grupo para o outro: depois
+              de 7 de janeiro, sandbox que ficou fora do preview só recebe o Spring '27 junto com a produção, e o teste de
+              regressão de Agentforce, fluxos e integrações com Data 360 deixa de ter janela antes da subida.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Consultar no Sandbox Preview Guide oficial em que grupo está
+              o sandbox da org e, se ele não estiver no preview e a equipe quiser testar antes, fazer o refresh até
+              7 de janeiro, às 23h de Brasília. Para a data exata em que o sandbox e a produção sobem, valer o que o
+              status oficial (aba de manutenção) mostra para a instância, já que as duas fontes oficiais trazem datas
+              diferentes para o preview (8 e 10 de janeiro).</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://admin.salesforce.com/blog/2026/admin-release-countdown-get-ready-for-spring-27">Salesforce Admins · Admin Release Countdown: Get Ready for Spring '27 (14 dez 2026)</a> ·
+            <a href="https://developer.salesforce.com/docs/atlas.en-us.264.0.pkg2_dev.meta/pkg2_dev/sfdx_dev_dev2gp_target_release_version.htm">Salesforce Developers · Target a Specific Release for Your Second-Generation Managed Packages During Salesforce Release Transitions</a></p>
+        </article>
+
+        <article class="item preparar">
+          <p class="faixa"><span class="rot preparar">Preparar</span>
+            <span class="rot prazo">fev 2027</span> Marketing Cloud Next · Data 360
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>Marketing Cloud ampliada: o Campaign Agent está em GA no Marketing Cloud Next, e a segmentação por meta e a ativação por agente no Data 360 estão previstas em beta para fevereiro de 2027</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>Em 16 de dezembro, a newsroom oficial publicou a ampliação da Marketing
+              Cloud. Na seção de disponibilidade do próprio texto: o <b>Campaign Agent</b> está "generally available
+              now in Marketing Cloud Next" — o profissional define meta de negócio e orçamento, e o agente monta a
+              campanha, gera conteúdo na voz da marca e ajusta a campanha conforme a atividade e o resultado; o
+              conector do Campaign Agent com o Contentful está previsto para dezembro de 2026; a
+              <b>segmentação por meta</b> (Goal-Based Segmentation) e a <b>ativação por agente</b> (Agentic
+              Activation) do Data 360, em que o profissional parte de uma meta e um agente monta, refina e distribui o
+              público pelos canais, estão previstas em beta para fevereiro de 2027. O texto também cita 15 skills de
+              Marketing Cloud em beta no plugin Salesforce in ChatGPT, recursos de Marketing Cloud e Data 360 para a
+              plataforma de anúncios da OpenAI já disponíveis, e suporte a MCP no Marketing Cloud Next e no Marketing
+              Cloud Engagement, sem item próprio nem data na seção de disponibilidade.</dd></div>
+            <div><dt>Por que importa</dt><dd>O Campaign Agent está anunciado como GA, não como direção: quem opera
+              Marketing Cloud Next já pode avaliá-lo na própria org. As duas funções de Data 360 mudam o ponto de partida do
+              segmento, da regra escrita à mão para a meta, mas ainda são beta e sem dia marcado.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Quem opera Marketing Cloud Next: conferir no Setup e nas
+              notas de versão se o Campaign Agent já aparece para a org e o que ele exige de licença e de dados antes
+              de testar. Para o Data 360, reservar para fevereiro uma avaliação em sandbox, sem plano de produção
+              em cima de função beta. O próprio texto avisa que inclui função ainda não lançada e que decisão de
+              compra deve se basear no que já está disponível.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/">Salesforce News · Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI (16 dez 2026)</a></p>
+        </article>
+
+        <article class="item acao">
+          <p class="faixa"><span class="rot acao">Ação</span>
+            <span class="rot prazo">77 dias</span> Agentforce · Plataforma · Agentes externos
+            <span class="conf">confiança média · fonte oficial com datas divergentes</span></p>
+          <h3>Salesforce in Claude chega a GA com skills de marketing, e o registro de agente ganha passo a passo oficial, mas sem confirmação explícita de GA e com duas datas oficiais que ainda não se explicam uma pela outra</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>Pendência das edições nº 16 e 17. Em 15 de dezembro, a newsroom anunciou o
+              Salesforce in Claude em GA, "generally available now for Claude Team and Enterprise plans", com
+              conjuntos de skills prontas para três equipes além de vendas: marketing (do planejamento da campanha ao
+              acompanhamento de resultado, incluindo montagem de público, criação de conteúdo e calendário de
+              marketing), receita e commerce. Cada conjunto exige licença do produto Salesforce correspondente e
+              respeita as permissões já existentes; o texto diz que cada agente registrado tem identidade própria,
+              responsável e acesso delimitado, e manda falar com o executivo de conta sobre o registro. Em 16 de
+              dezembro, o blog oficial de desenvolvedores (edição em japonês) publicou o passo a passo do registro
+              de agente de terceiros no Headless Toolkit App, testado em Developer Edition: desde dezembro de 2026,
+              o agente externo é registrado antes de se conectar, ganha identidade própria e pode ter o acesso
+              restrito por escopo. O texto avisa que as conexões existentes não migram sozinhas, que cada agente
+              precisa ser registrado de novo, e cita o aviso da tela de servidores MCP: "Beginning 2027-12-08,
+              this org will accept MCP requests only from registered agents". Diz também que prazo e condição de
+              migração variam com o contrato. O texto de 2 de dezembro sobre preço de agentes, relido nesta
+              edição, segue sem nota de atualização e com o prazo de 8 de março de 2027 para registrar os agentes
+              pessoais já em uso.</dd></div>
+            <div><dt>Por que importa</dt><dd>O Salesforce in Claude deixou de ser previsão. O registro já tem
+              caminho documentado, mas nenhuma fonte oficial lida diz com todas as letras que ele entrou em GA em 8
+              de dezembro, e há duas datas na praça: 8 de março de 2027 no texto de preço e 8 de dezembro de 2027 na
+              tela citada pelo blog. Até isso se resolver, a data mais cedo é a que vale para planejar.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Manter o inventário de agentes externos e pessoais conectados à
+              org (plugins de assistente, conexões MCP, aplicativos de cliente externo) e planejar o registro de
+              cada um antes de 8 de março de 2027. Testar o registro primeiro em Developer Edition ou sandbox, como
+              o próprio blog recomenda.</dd></div>
+            <div><dt>Conferir</dt><dd>O prazo que vale para a org na página oficial "Move Existing Agents to the
+              Headless Toolkit App" (que não abriu nesta edição) e no Setup, antes de tratar qualquer uma das duas
+              datas como definitiva.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/">Salesforce News · Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available (15 dez 2026)</a> ·
+            <a href="https://developer.salesforce.com/blogs/2026/12/headless-toolkit-app-agent-identity-jp">Salesforce Developers Blog · Headless Toolkit App でエージェントを登録する (16 dez 2026, em japonês)</a> ·
+            <a href="https://www.salesforce.com/news/stories/agents-pricing-packaging-update/">Salesforce News · How Agents Will Work with Salesforce, and What It Will Cost (2 dez 2026)</a></p>
+        </article>
+
+        <article class="item preparar">
+          <p class="faixa"><span class="rot preparar">Preparar</span>
+            <span class="rot prazo">perto de mar 2027</span> Agentforce · Agent Script · Modelos
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>Agentforce: o novo Agentforce Builder troca o motor de raciocínio do GPT-4.1 pelo GPT-5.6 Luna, e a Salesforce pede para planejar a troca porque o GPT-4.1 sai de linha perto de março de 2027</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>Em 15 de dezembro, o blog oficial de desenvolvedores publicou as novidades
+              do Agent Script no Winter '27. O texto diz que o novo Agentforce Builder está levando o motor de
+              raciocínio do GPT-4.1 para o GPT-5.6 Luna e orienta: "Plan the move now, because OpenAI is retiring
+              GPT-4.1 near March 2027". Agora dá para escolher o modelo do agente, de cada subagente e dos processos
+              de apoio, e o texto recomenda rodar as conversas de teste antes de ativar a versão, porque um modelo
+              novo pode se comportar de outro jeito. No mesmo texto, o modo de idioma adaptativo, em que o agente
+              responde no idioma de cada mensagem, entrou em GA; ele é ignorado em canal de voz.</dd></div>
+            <div><dt>Por que importa</dt><dd>Troca de modelo de raciocínio muda resposta de agente que já está em
+              produção. O prazo é aproximado, sem dia, e a Salesforce atribui a data à OpenAI, em post de blog e não
+              em nota de versão.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Listar os agentes que rodam em GPT-4.1, montar o conjunto de
+              conversas de teste de cada um e reservar um ciclo para testar a troca antes de março. Quem atende em
+              português e usa o modo adaptativo: definir o idioma padrão do canal de voz, que não segue o modo
+              adaptativo.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://developer.salesforce.com/blogs/2026/12/whats-new-in-agent-script-for-winter-27">Salesforce Developers Blog · What's New in Agent Script for Winter '27 (15 dez 2026)</a></p>
+        </article>
+
+        <article class="item observar">
+          <p class="faixa"><span class="rot observar">Observar</span>
+            <span class="rot prazo">encerrado</span> Agentforce · MCE · Data 360 · Status
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>Status da semana: criação e registro de agente travados para parte dos clientes de 493 instâncias por quase 18 horas, links de CloudPages com falha no Marketing Cloud Engagement e consultas lentas no Data 360</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>A API pública do status oficial registrou três incidentes dos produtos deste
+              boletim, todos resolvidos e de severidade "minor". No <b>20004661</b> (Agentforce), de 18 de dezembro às
+              19h25 UTC até 19 de dezembro às 13h00 UTC (16h25 de 18 de dezembro às 10h00 de 19 de dezembro em
+              Brasília), em 493 instâncias, parte dos clientes não conseguia criar nem registrar agentes e via um erro
+              de falta de Flex Credits mesmo tendo crédito; uma primeira versão da correção deu erro em teste e foi
+              revertida, e a correção final removeu a checagem que gerava a mensagem. Quatro instâncias (USA774S,
+              USA716, USA728 e USA1000) ganharam registros próprios (20004667 a 20004670), com fim do impacto entre
+              09h19 e 17h05 UTC de 19 de dezembro (06h19 e 14h05 de Brasília). No <b>20004652</b> (Marketing Cloud
+              Engagement, CloudPages e Email Studio), de 16 de dezembro às 00h30 UTC até 09h28 UTC (21h30 de 15 de
+              dezembro às 06h28 de 16 de dezembro em Brasília), em 18 instâncias, clientes com domínio de marca podiam
+              ter erro de conexão ao abrir link redirecionado, link de "ver no navegador" ou CloudPage; o envio não
+              foi afetado. No <b>20004655</b> (Data 360, serviço "Customer360Audiences"), de 16 de dezembro às 20h00
+              UTC até 17 de dezembro às 01h32 UTC (17h00 às 22h32 de 16 de dezembro em Brasília), em 14 instâncias,
+              entre elas a BRA14, um acúmulo de consultas grandes deixou o serviço de consulta lento e fez consultas
+              falharem, inclusive com impacto descrito em agente de voz e roteamento de casos.</dd></div>
+            <div><dt>Por que importa</dt><dd>O incidente de Agentforce bateu justamente no registro de agente, que é a
+              tarefa com prazo deste ciclo. O do Marketing Cloud Engagement não parou envio, mas quem clicou em link
+              de e-mail de domínio de marca naquela madrugada pode ter dado com erro.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Se a org está numa das instâncias listadas, refazer a criação
+              ou o registro de agente que tenha falhado em 18 e 19 de dezembro, e não tratar como queda de
+              engajamento real os cliques que faltarem nos e-mails enviados na noite de 15 para 16 de dezembro.
+              Fora isso, nada a fazer.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://api.status.salesforce.com/v1/incidents">Salesforce Trust Status · API de incidentes (20004661, 20004667 a 20004670, 20004652, 20004655)</a></p>
+        </article>
+
+        <article class="item observar">
+          <p class="faixa"><span class="rot observar">Observar</span>
+            <span class="rot prazo">em aberto</span> Agentforce · Contact Center · Status
+            <span class="conf">confiança alta · fonte oficial</span></p>
+          <h3>AFCC Native Voice: o incidente do upload de mídia segue aberto, com 13 instâncias listadas e nenhuma atualização desde 11 de dezembro</h3>
+          <dl class="campos">
+            <div><dt>O que mudou</dt><dd>Nada, e é isso o que se registra. O incidente 20004610 — upload de mídia nova
+              travado no Media File Management do AFCC Native Voice desde 23 de novembro, tema das edições nº 15 a
+              17 — continuava "Active", sem horário de fim e com as mesmas 13 instâncias listadas na leitura feita
+              antes do corte desta edição, em 21 de dezembro às 07h04 UTC (04h04 de Brasília). A última atualização
+              continua sendo a de 11 de dezembro, às 11h21 UTC (08h21 de Brasília), quando a Salesforce disse que
+              seguia implantando a correção nas instâncias restantes. Nenhum registro novo de resolução por instância
+              apareceu na janela.</dd></div>
+            <div><dt>Por que importa</dt><dd>Quem está numa das instâncias listadas completa quatro semanas sem
+              conseguir subir áudio novo de URA, e o registro não traz previsão de término.</dd></div>
+            <div><dt>O que fazer</dt><dd class="fazer">Quem opera AFCC Native Voice: seguir conferindo se a instância
+              da org ainda aparece no incidente 20004610 e testar o upload de novo quando ela sair da lista. O artigo
+              de Known Issue citado no incidente segue como referência oficial.</dd></div>
+          </dl>
+          <p class="fontes"><a href="https://api.status.salesforce.com/v1/incidents">Salesforce Trust Status · API de incidentes (20004610)</a></p>
+        </article>
+
+      <!-- ITENS-FIM -->
+      </div>
+    </div>
+
+    <aside>
+      <div class="agenda">
+        <h2>Agenda</h2>
+        <p class="nota">Contagem a partir de 21 de dezembro de 2026. O início do preview do Spring '27 aparece como
+          8 de janeiro no blog oficial de admins e como 10 de janeiro na documentação para desenvolvedores; a linha
+          usa a data mais cedo. O beta das funções de Data 360 e a GA dos agentes corporativos e de parceiro estão
+          previstos só como "fevereiro", sem dia, e a saída do GPT-4.1 só como "perto de março"; por isso nenhum dos
+          três entra como linha. As datas de reroteamento dos modelos Gemini 3.6 e 3.7 Flash (1º e 31 de março de
+          2027), confirmadas na <a href="/jornal/salesforce/2026-11-16/">edição nº 13</a>, continuam sem
+          reconferência e fora da lista.</p>
+        <div class="linha quente">
+          <div class="dias">0<span>dias</span></div>
+          <div class="oque"><b>Notas de versão do Spring '27 previstas para revisão</b><time datetime="2026-12-21">21 dez</time></div>
+        </div>
+        <div class="linha morna">
+          <div class="dias">17<span>dias</span></div>
+          <div class="oque"><b>Prazo para o refresh do sandbox que deve ir para o preview (23h de Brasília)</b><time datetime="2027-01-07">7 jan</time></div>
+        </div>
+        <div class="linha morna">
+          <div class="dias">18<span>dias</span></div>
+          <div class="oque"><b>Início do preview do Spring '27 nos sandboxes</b><time datetime="2027-01-08">8 jan</time></div>
+        </div>
+        <div class="linha morna">
+          <div class="dias">25<span>dias</span></div>
+          <div class="oque"><b>Primeira data do Spring '27 em produção</b><time datetime="2027-01-15">15 jan</time></div>
+        </div>
+        <div class="linha morna">
+          <div class="dias">31<span>dias</span></div>
+          <div class="oque"><b>Premium Agentic Security: meta de GA (fonte sem ano explícito)</b><time datetime="2027-01-21">21 jan</time></div>
+        </div>
+        <div class="linha">
+          <div class="dias">46<span>dias</span></div>
+          <div class="oque"><b>Segunda data do Spring '27 em produção</b><time datetime="2027-02-05">5 fev</time></div>
+        </div>
+        <div class="linha">
+          <div class="dias">61<span>dias</span></div>
+          <div class="oque"><b>Última data do Spring '27 em produção</b><time datetime="2027-02-20">20 fev</time></div>
+        </div>
+        <div class="linha">
+          <div class="dias">77<span>dias</span></div>
+          <div class="oque"><b>Prazo para registrar os agentes pessoais já em uso</b><time datetime="2027-03-08">8 mar</time></div>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  <section class="limites">
+    <h2>O que este jornal não enxerga</h2>
+    <p>Esta edição foi montada só com fontes públicas, e o nível de confiança vem declarado item a item. A janela
+      vai de 14 de dezembro, depois das 05h de Brasília (corte da nº 17), até 21 de dezembro, 05h de Brasília.</p>
+    <ul>
+      <li><b>As notas de versão de Marketing Cloud Next, Data 360 e Marketing Cloud Engagement continuaram sem
+        abrir</b>, assim como o changelog consolidado (<code>release-notes.rn_change_log.htm</code>): todas, pela
+        rota nova e pela antiga (<code>/apex/HTViewHelpDoc?id=…</code>), trouxeram só "Sorry to interrupt / CSS
+        Error". Por isso não deu para ver se as notas do Spring '27, previstas para 21 de dezembro, já estavam no
+        ar, e nenhum item desta edição vem de nota de versão. As páginas de ajuda do Headless Toolkit App citadas
+        pelo blog de desenvolvedores, entre elas a de migração de agentes existentes, e a nota de versão da troca
+        de modelo do Agentforce Builder deram o mesmo erro.</li>
+      <li><b>A tabela de transição de releases da documentação para desenvolvedores</b>, fonte da data de 10 de
+        janeiro usada na nº 17, respondeu HTTP 403 e não foi reconferida; a divergência com o blog de admins está
+        registrada no item do Spring '27.</li>
+      <li><b>O artigo de Known Issue do incidente do AFCC Native Voice</b>
+        (<code>help.salesforce.com/s/issue?id=a02g700000FNXaX</code>) continuou sem abrir; o item se apoia só no
+        registro de incidente.</li>
+      <li><b>A API de incidentes do status oficial foi lida inteira</b> (68 registros), às 07h04 UTC de 21 de
+        dezembro (04h04 de Brasília). Fora do foco deste boletim, a janela teve: uma interrupção de severidade
+        "major" do Marketing Cloud Account Engagement, de 16 de dezembro às 14h15 UTC até 19 de dezembro às 02h30
+        UTC (11h15 de 16 de dezembro às 23h30 de 18 de dezembro em Brasília), em que usuários não acessavam o
+        serviço e envio e envio de teste falhavam em e-mails com links rastreados do construtor novo, com registro
+        irmão em 19 instâncias da plataforma; atraso de mais de 24 horas no Einstein Conversation Insights para
+        quem usa uma integração de reunião de terceiros, de 15 a 20 de dezembro; falhas no Enhanced Chat de clientes
+        de Government Cloud até 15 de dezembro; degradações de Tableau, CRM Analytics, MuleSoft Anypoint Monitoring e
+        B2C Commerce; e degradações curtas no serviço central da plataforma.</li>
+      <li><b>Os blogs oficiais de admins e de desenvolvedores</b> responderam HTTP 403 à leitura direta das
+        páginas; a lista de posts e o texto dos posts citados foram lidos pela API pública de cada site. No blog de
+        admins, os posts de 15 a 17 de dezembro (checklist de admin para 2027, checklist de segurança de dados
+        para IA, adoção, uma história de fim de ano) não foram lidos por inteiro e ficaram de fora. No de
+        desenvolvedores, o Orchestrate em beta aberto no Agentforce Vibes (17 de dezembro) não tem data nem muda a
+        operação de quem administra a plataforma.</li>
+      <li><b>A newsroom oficial</b> teve, além dos dois textos citados, um vídeo sobre agentes prontos (15 de
+        dezembro) e uma história de cliente (14 de dezembro), que este jornal não cobre.</li>
+      <li><b>A lista de comunicados em investor.salesforce.com</b> não carregou (ficou em "Loading"). Na SEC, a
+        lista de documentos da Salesforce não tem 8-K dentro da janela; só formulários de negociação de ações por
+        executivos, fora do foco.</li>
+      <li><b>Cobertura secundária sobre o calendário do Spring '27</b> (Salesforce Ben e outros) foi vista na busca,
+        com datas que também divergem entre si, e nada dela entrou como fato.</li>
+      <li><b>Comunicados de Partner Community e de PAM</b> não entram aqui: são canais fechados.</li>
+      <li><b>Nada específico de cliente</b> entra neste jornal, em nenhuma edição. Ele fala de plataforma, não de
+        conta.</li>
+    </ul>
+  </section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <p><strong>Boletim Salesforce</strong> · edição nº 18, publicada em 21 de dezembro de 2026 ·
+      <a href="/jornal/salesforce/">todas as edições</a> · <a href="/jornal/">capa</a></p>
+    <p><strong>Kauê Walter</strong> · Gerente de Marketing e Marketing Cloud Lead na Visum Digital ·
+      Caraguatatuba, São Paulo</p>
+    <p>Página pessoal e profissional. As opiniões e projetos aqui apresentados são de
+      responsabilidade individual e não representam posições de empregadores ou clientes.</p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     BLOCO-MODELO · copie daqui para acrescentar um item à mão
+
+     Cole dentro de <div class="itens">, entre ITENS-INICIO e ITENS-FIM.
+     Troque a palavra "acao" por "preparar" ou "observar" nos DOIS lugares
+     (na classe do article e na classe do span do rótulo).
+     A linha "Conferir" só existe quando a fonte é secundária: apague-a
+     quando a fonte for oficial.
+
+<article class="item acao">
+  <p class="faixa"><span class="rot acao">Ação</span>
+    <span class="rot prazo">N dias</span> Assunto
+    <span class="conf">confiança alta · fonte oficial</span></p>
+  <h3>Manchete do item, curta e afirmativa</h3>
+  <dl class="campos">
+    <div><dt>O que mudou</dt><dd>O fato, com data e nome próprio.</dd></div>
+    <div><dt>Por que importa</dt><dd>A consequência prática, sem adjetivo.</dd></div>
+    <div><dt>O que fazer</dt><dd class="fazer">Prática profissional genérica. Nunca movimento comercial, nunca nome de cliente.</dd></div>
+    <div><dt>Conferir</dt><dd>Onde confirmar antes de isso virar compromisso.</dd></div>
+  </dl>
+  <p class="fontes"><a href="https://">Nome da fonte</a></p>
+</article>
+
+     E uma linha da agenda lateral, para colar dentro de div class="agenda".
+     Use "quente" até 7 dias, "morna" de 8 a 45, e sem classe acima disso:
+
+<div class="linha quente">
+  <div class="dias">N<span>dias</span></div>
+  <div class="oque"><b>O que acontece</b><time datetime="2026-01-01">1 jan</time></div>
+</div>
+
+     ============================================================ -->
+
+<script>
+/* A restauração do tema já rodou no <head>. Aqui só o botão. */
+(function(){
+  var b = document.getElementById('tgl');
+  if(!b) return;
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  function escuroAgora(){
+    var a = document.documentElement.getAttribute('data-theme');
+    return a ? a === 'dark' : mq.matches;
+  }
+  function sincroniza(){ b.setAttribute('aria-pressed', escuroAgora() ? 'true' : 'false'); }
+  sincroniza();
+  if (mq.addEventListener) mq.addEventListener('change', sincroniza);
+  b.addEventListener('click', function(){
+    var novo = escuroAgora() ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', novo);
+    try{ localStorage.setItem('kw-tema', novo); }catch(e){}
+    sincroniza();
+  });
+})();
+</script>
+
+</body>
+</html>
